@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-05T07:58:42+00:00",
+  "updated_at": "2026-12-05T17:16:39+00:00",
   "items": [
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Trump renames California forest after John Wayne after airport removes actor's name",
+      "description": "In an executive order, Trump announced that the San Bernardino National Forest will now be named after late actor John Wayne.",
+      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T16:59+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:55+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:39+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:11+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T12:28+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Community cafe tackles food poverty and isolation",
+      "description": "New community kitchen will help those struggling with the cost of living and loneliness.",
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T12:20+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Wildlife charity launches winter bird appeal",
+      "description": "Cornwall Wildlife Trust is aiming to raise £20,000 to help restore habitats.",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T11:13+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T10:59+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+      "description": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
+      "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T10:09+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T10:04+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "description": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
+      "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T09:14+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T08:54+00:00"
+    },
     {
       "category": "Technology",
       "source": "BBC News",
@@ -21,17 +117,9 @@
       "category": "Science",
       "source": "BBC News",
       "title": "Volunteers plant hundreds of wildflowers for bees",
-      "description": "The aim is to create a wildflower meadow for pollinators like bees, alongside trees and hedges.",
+      "description": "The aim is to create a wildflower meadow called Bourneside for pollinators such as bees.",
       "link": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T07:13+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T06:57+00:00"
     },
     {
       "category": "World",
@@ -42,14 +130,6 @@
       "published": "2026-12-05T06:56+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "PM Modi to visit Charan Singh’s village as NDA gears up for UP poll campaign",
-      "description": "5-pm-modi-up-rally-charan-singh-rally",
-      "link": "https://indianexpress.com/article/india/pm-narendra-modi-rld-rally-charan-singh-birth-anniversary-10992700/",
-      "published": "2026-12-05T06:25+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "Highway tunnel fire in China kills 26, state media reports",
@@ -58,44 +138,12 @@
       "published": "2026-12-05T06:05+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "10 Months On: India’s first Vande Bharat Sleeper maintains over 100% occupancy on Howrah-Kamakhya route",
-      "description": "vande bharat sleeper (1)",
-      "link": "https://indianexpress.com/article/india/indias-first-vande-bharat-sleeper-112-percent-occupancy-howrah-kamakhya-10992611/",
-      "published": "2026-12-05T05:29+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "description": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T05:25+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Mumbai-Bengaluru Vande Bharat Sleeper sees strong demand, records 122% occupancy in first month",
-      "description": "vande bharat sleeper",
-      "link": "https://indianexpress.com/article/india/mumbai-bengaluru-vande-bharat-sleeper-122-percent-occupancy-10992561/",
-      "published": "2026-12-05T04:55+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "On India’s AI law agenda: Should foreign firms face additional obligations?",
-      "description": "artificial intelligence",
-      "link": "https://indianexpress.com/article/business/artificial-intelligence-law-agenda-india-foreign-firms-additional-obligations-10992553/",
-      "published": "2026-12-05T04:27+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T03:57+00:00"
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:02+00:00"
     },
     {
       "category": "World",
@@ -114,22 +162,6 @@
       "published": "2026-12-05T03:44+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Gold Rate Today, December 5: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-      "description": "gold rate",
-      "link": "https://indianexpress.com/article/india/gold-rate-today-december-5-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-10992471/",
-      "published": "2026-12-05T03:22+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "India news Live Updates, 5 December 2026: Parliament Winter Session 2026 to begin on December 21, end on December 30, announces Kiren Rijiju",
-      "description": "rijiju",
-      "link": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-5-december-2026-delhi-aqi-tejashwi-yadav-rjd-delimitation-telangana-bengal-weather-lowest-temperature-10992459/",
-      "published": "2026-12-05T03:18+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
@@ -144,14 +176,6 @@
       "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
       "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T02:08+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T02:00+00:00"
     },
     {
       "category": "World",
@@ -179,35 +203,11 @@
     },
     {
       "category": "Technology",
-      "source": "The Indian Express",
-      "title": "Energy independence is a marathon; we need to be strategic: Raiyaan Shingati, Transition VC",
-      "description": "Raiyaan Shingati (1)",
-      "link": "https://indianexpress.com/article/technology/tech-news-technology/transition-vc-raiyaan-shingati-india-energy-transition-hardware-startups-china-10991738/",
-      "published": "2026-12-05T01:30+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Will consider even death penalty for cow slaughter, Madhya Pradesh CM says",
-      "description": "WhatsApp Image 2026-12-05 at 01.10.20",
-      "link": "https://indianexpress.com/article/india/will-consider-even-death-penalty-for-cow-slaughter-madhya-pradesh-cm-says-10992260/",
-      "published": "2026-12-05T01:25+00:00"
-    },
-    {
-      "category": "Technology",
       "source": "BBC News",
       "title": "Tech Now",
       "description": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
       "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T01:00+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "MEA: Unrest in Bangladesh stems from internal issues",
-      "description": "MEA-randhir_20260319202117_20260417235346_20260606002232_20260724231826_20260826232231_20260908224740_20261028220015_20261125190357_20261205004027.jpg",
-      "link": "https://indianexpress.com/article/india/mea-unrest-in-bangladesh-stems-from-internal-issues-10992340/",
-      "published": "2026-12-05T00:40+00:00"
     },
     {
       "category": "World",
@@ -218,22 +218,6 @@
       "published": "2026-12-05T00:11+00:00"
     },
     {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
-      "description": "RBI press conference",
-      "link": "https://indianexpress.com/article/business/economy/rbi-hikes-repo-rate-by-50-bps-to-6-in-fight-against-inflation-10992302/",
-      "published": "2026-12-04T23:04+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "Government notifies residency check rules for tax relief under treaties",
-      "description": "fdi_20261016200012_20261204230049.jpg",
-      "link": "https://indianexpress.com/article/business/government-notifies-residency-check-rules-for-tax-relief-under-treaties-10992301/",
-      "published": "2026-12-04T23:01+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "Why are Cubans scavenging for goods on a beach?",
@@ -242,28 +226,12 @@
       "published": "2026-12-04T23:00+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T21:55+00:00"
-    },
-    {
       "category": "Technology",
       "source": "BBC News",
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
       "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T21:14+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T20:54+00:00"
     },
     {
       "category": "Business",
@@ -298,36 +266,12 @@
       "published": "2026-12-04T19:02+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T18:34+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Government launches free online portal for job, entrance exam preparation",
-      "description": "online-coaching-institution-iit-jee-neet-fee-refund-consumer-news_20261204183358.jpg",
-      "link": "https://indianexpress.com/article/india/government-launches-free-online-portal-for-job-entrance-exam-preparation-10992220/",
-      "published": "2026-12-04T18:34+00:00"
-    },
-    {
       "category": "Technology",
       "source": "BBC News",
       "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
       "description": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
       "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T18:26+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T18:19+00:00"
     },
     {
       "category": "Business",
@@ -348,46 +292,6 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Chris Hemsworth charged at by man at Avengers event",
-      "description": "Australian police have charged a 27-year-old with causing public nuisance.",
-      "link": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T17:17+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "description": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T16:52+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "SpiceJet crisis: Cash-strapped airline to suspend scheduled flights till December 10",
-      "description": "spicejet file photo",
-      "link": "https://indianexpress.com/article/business/aviation/spicejet-suspends-scheduled-flights-december-5-to-10-charter-operations-10992136/",
-      "published": "2026-12-04T16:13+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘Government wants my death’: Kashmiri separatist Yasin Malik alleges medical negligence, writes to Chief Justice of Delhi High Court",
-      "description": "Yasin-Malik_20261204161033.jpg",
-      "link": "https://indianexpress.com/article/india/yasin-malik-writes-delhi-high-court-acting-10992126/",
-      "published": "2026-12-04T16:12+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘Historic turnout’: Ladakh polls see 71.85% voting, now over to December 6",
-      "description": "ladakh",
-      "link": "https://indianexpress.com/article/india/ladakh-records-71-85-percent-turnout-eight-hill-council-polls-10992088/",
-      "published": "2026-12-04T16:07+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
       "title": "How deadly riots in Indonesia's Papua region unfolded",
       "description": "Police say at least 62 people were killed and more than 50 of them were civilians.",
       "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
@@ -400,14 +304,6 @@
       "description": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received.",
       "link": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T15:31+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Congress, BJP workers come to blows during protest in Dehradun, woman leader slapped",
-      "description": "IYC",
-      "link": "https://indianexpress.com/article/india/congress-bjp-workers-clash-dehradun-headquarters-delimitation-protest-swati-negi-alleges-assault-black-ink-10992046/",
-      "published": "2026-12-04T15:12+00:00"
     },
     {
       "category": "Business",
@@ -426,14 +322,6 @@
       "published": "2026-12-04T14:52+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "After questioning global rankings, India gets 52nd in governance index by body it chaired",
-      "description": "V srinivas",
-      "link": "https://indianexpress.com/article/india/india-ranks-52-out-of-164-countries-first-ever-iias-governance-index-2026-seoul-v-srinivas-10992003/",
-      "published": "2026-12-04T14:39+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "What we know about deadly accident at Russian nuclear centre",
@@ -442,36 +330,12 @@
       "published": "2026-12-04T14:19+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Winter Session of Parliament from December 21",
-      "description": "Rajya Sabha",
-      "link": "https://indianexpress.com/article/india/rajya-sabha-session-december-21-to-30-2026-parliamentary-affairs-10991960/",
-      "published": "2026-12-04T13:55+00:00"
-    },
-    {
       "category": "Business",
       "source": "BBC News",
       "title": "Wall Street to launch all-night share trading",
       "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
       "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T13:26+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Railways upgrades 137-year-old Khari River Bridge in UP, paving way for faster trains on Delhi-Chennai route",
-      "description": "khari river bridge (1)",
-      "link": "https://indianexpress.com/article/india/railways-upgrades-137-year-old-khari-river-bridge-in-up-paving-way-for-faster-trains-on-delhi-chennai-route-10991860/",
-      "published": "2026-12-04T13:22+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Congress abusing everyone who supported us in the Parliament: Modi in first public speech after Delimitation Bill",
-      "description": "Modi (1)",
-      "link": "https://indianexpress.com/article/india/pm-modi-tirupati-speech-womens-reservation-bill-congress-chandrababu-naidu-10991913/",
-      "published": "2026-12-04T13:20+00:00"
     },
     {
       "category": "Technology",
@@ -496,14 +360,6 @@
       "description": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
       "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T12:17+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘I’m your part-time brother,’ M K Stalin told Rahul Gandhi: Dayanidhi Maran",
-      "description": "DMK-and-Congress-leaders-say-M-K-Stalin-left-and-Rahul-Gandhi-had-scheduling-problems.-file_20260507071734.jpg",
-      "link": "https://indianexpress.com/article/india/dayanidhi-maran-rahul-gandhi-mk-stalin-brother-dmk-congress-split-delimitation-bills-10991724/",
-      "published": "2026-12-04T12:04+00:00"
     },
     {
       "category": "Science",
@@ -538,68 +394,12 @@
       "published": "2026-12-04T11:36+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "After missing delimitation vote, Congress MP Padole drops Rs 5 crore bribery bomb",
-      "description": "Prashant Padole delimitation bill missed vote",
-      "link": "https://indianexpress.com/article/india/delimitation-vote-support-congress-mp-padole-5-crore-bribery-bomb-fake-accident-10991673/",
-      "published": "2026-12-04T11:26+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Railways eyes smart monitoring system to prevent overhead wire theft",
-      "description": "overhead wire theft railway",
-      "link": "https://indianexpress.com/article/india/railways-eyes-smart-monitoring-system-to-prevent-overhead-wire-theft-10991448/",
-      "published": "2026-12-04T11:14+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Prashant Kishor’s two questions for Tejashwi, Misa: Why vote for delimitation, who booked chartered flights",
-      "description": "prahsnat misa",
-      "link": "https://indianexpress.com/article/india/prashant-kishor-questions-misa-bharti-delimitation-vote-10991638/",
-      "published": "2026-12-04T11:08+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "Listing improves governance, resilience of NBFCs: RBI Governor amid Tata Sons debate",
-      "description": "rbi tata",
-      "link": "https://indianexpress.com/article/business/tata-sons-listing-governance-financial-resilience-rbi-governor-10991615/",
-      "published": "2026-12-04T10:58+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
-      "description": "rbi_0c57be",
-      "link": "https://indianexpress.com/article/business/economy/rbi-gold-loan-stress-sanjay-malhotra-monitoring-select-lenders-10991601/",
-      "published": "2026-12-04T10:50+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Blast at Kerala temple town of Guruvayur leaves two dead, several injured",
-      "description": "kerala blast",
-      "link": "https://indianexpress.com/article/india/guruvayur-blast-kerala-dead-several-injured-10991590/",
-      "published": "2026-12-04T10:44+00:00"
-    },
-    {
       "category": "Technology",
       "source": "BBC News",
       "title": "Game companies told to do more to protect children from loot boxes",
       "description": "The government says agreements with game companies are not working, but stops short of legislation.",
       "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T10:31+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Owaisi hits back at Rahul: ‘Don’t need Congress to fight communal forces’",
-      "description": "owaisi (1)",
-      "link": "https://indianexpress.com/article/india/asaduddin-owaisi-abstain-delimitation-vote-aimim-parliament-womens-quota-congress-10991562/",
-      "published": "2026-12-04T10:20+00:00"
     },
     {
       "category": "Technology",
@@ -616,78 +416,6 @@
       "description": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
       "link": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T09:58+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "India’s new tax residency rules: Who gets relief, who faces further scrutiny",
-      "description": "finance ministry",
-      "link": "https://indianexpress.com/article/business/economy/new-tax-residency-rules-finance-ministry-tiger-global-sc-order-10991475/",
-      "published": "2026-12-04T09:45+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "The Indian Express",
-      "title": "Ninja Crispi review: A compact air fryer that simplifies cooking",
-      "description": "Ninja Crispi 1",
-      "link": "https://indianexpress.com/article/technology/tech-reviews/ninja-crispi-air-fryer-review-10991285/",
-      "published": "2026-12-04T08:27+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Prashant Kishor won’t apologise for calling NDA MLAs ‘thieves’; Assembly sends matter to Ethics Committee",
-      "description": "prashant-kishor-interview_20261007204223_20261204080246.jpg",
-      "link": "https://indianexpress.com/article/india/prashant-kishor-mlas-corrupt-bihar-assembly-ethics-committee-10991314/",
-      "published": "2026-12-04T08:04+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Kuno gets another litter of cheetahs. Is a self-sustaining population finally in sight?",
-      "description": "kuno cubs - 1600",
-      "link": "https://indianexpress.com/article/india/kuno-cheetah-cubs-population-10991279/",
-      "published": "2026-12-04T07:56+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Delhi-Mumbai route: Railways upgrades power system to support 160 kmph train speeds",
-      "description": "indian railways speed",
-      "link": "https://indianexpress.com/article/india/delhi-mumbai-rail-route-power-upgrade-160-kmph-trains-10991251/",
-      "published": "2026-12-04T07:52+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Amarinder Singh was asked when he started feeling he should quit BJP. His reply",
-      "description": "Amarinder Singh",
-      "link": "https://indianexpress.com/article/india/captain-amarinder-singh-congress-ghar-wapsi-bjp-10991291/",
-      "published": "2026-12-04T07:49+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Delimitation, not women’s quota, was the real agenda: TMC’s Menaka Guruswamy",
-      "description": "Photo (62)",
-      "link": "https://indianexpress.com/article/india/menaka-guruswamy-delimitation-womens-reservation-democracy-10991280/",
-      "published": "2026-12-04T07:36+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Congress workers now deface Telangana Bhavan, KTR has a stern message",
-      "description": "defacement-1600",
-      "link": "https://indianexpress.com/article/india/congress-workers-deface-telangana-bhavan-ktr-rahul-gandhi-force-10991205/",
-      "published": "2026-12-04T07:14+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Join Congress or float a new party? Rohit Pawar at Kharge’s home",
-      "description": "Rohit Pawar",
-      "link": "https://indianexpress.com/article/india/rohit-pawar-mallikarjun-kharge-congress-new-party-ncp-sp-delimitation-bill-10991179/",
-      "published": "2026-12-04T06:47+00:00"
     },
     {
       "category": "India",
@@ -714,68 +442,12 @@
       "published": "2026-12-04T06:26+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘Won’t fight polls’: Capt Amarinder Singh on Congress return after 5 years",
-      "description": "Capt. Amarinder Singh (3)",
-      "link": "https://indianexpress.com/article/india/capt-amarinder-singh-congress-return-after-5-years-10991110/",
-      "published": "2026-12-04T06:07+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "The survivor who still can't go home 100 days after Nepal flood",
       "description": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August.",
       "link": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T06:01+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "Barrier-less tolling to save around Rs 2,000 crore across NH toll plazas: Report",
-      "description": "nhai_20261204060033.jpg",
-      "link": "https://indianexpress.com/article/business/barrier-less-tolling-around-crore-across-nh-toll-plazas-report-10991090/",
-      "published": "2026-12-04T06:01+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘Abused Muslims in Parliament’: Rahul Gandhi slams Amit Shah over ‘kathmullahs’ jibe",
-      "description": "4-Rahul-Gandhi-Amit-Shah",
-      "link": "https://indianexpress.com/article/india/rahul-gandhi-amit-shah-kathmullahs-remark-10991024/",
-      "published": "2026-12-04T05:01+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Gold Rate Today, December 4: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-      "description": "gold prices",
-      "link": "https://indianexpress.com/article/india/gold-rate-today-december-4-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-10990982/",
-      "published": "2026-12-04T04:45+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "RBI’s outsized rate hike to check rising costs, GDP growth forecast raised",
-      "description": "RBI Governor Sanjay Malhotra Official Address",
-      "link": "https://indianexpress.com/article/business/rbi-repo-rate-hiked-50-bps-10990976/",
-      "published": "2026-12-04T04:36+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "India News Live Updates, 4 December 2026: Mamata Banerjee promises action against Kirti Azad over cross-voting",
-      "description": "nodal-mamata-4col_20260925195846_20260926094835_20260927005715_20261001105934_20261130112304_20261130211517.jpg",
-      "link": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-4-december-2026-indian-seafarer-un-security-council-congress-india-bloc-rbi-mpc-spicejet-rahul-gandhi-uppcs-narendra-modi-delimitation-10990897/",
-      "published": "2026-12-04T03:39+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Everyday life without them: 100 days later, kin await word on missing family in Nepal floods",
-      "description": "f723fce7-2037-4ab6-bc72-084aded62700",
-      "link": "https://indianexpress.com/article/india/nepal-floods-kin-await-word-on-missing-family-10990708/",
-      "published": "2026-12-04T03:30+00:00"
     },
     {
       "category": "Business",
@@ -786,21 +458,354 @@
       "published": "2026-12-04T01:51+00:00"
     },
     {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "RBI Monetary Policy meeting Highlights: RBI raises GDP growth forecast for FY-27 as it hikes lending rate to 6%",
-      "description": "rbi-governor_20260420231147_20260605222616_20260727100722.jpg",
-      "link": "https://indianexpress.com/article/business/rbi-mpc-meeting-live-updates-repo-rate-announced-governor-sanjay-malhotra-10989908/",
-      "published": "2026-12-04T01:46+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Carney abandons 2030 climate target as his major projects bill advances",
       "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
       "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T01:41+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+      "description": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T01:41+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "How 2026 became one of the most extraordinary weather years on record",
+      "description": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+      "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T00:56+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Why people see totally different social media comments",
+      "description": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T00:14+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
+      "description": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T00:09+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "How raising cows taught city kids about their food",
+      "description": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
+      "link": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T00:00+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "BBC Inside Science",
+      "description": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made.",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T21:00+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Watch: World's largest wildlife crossing opens in California",
+      "description": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+      "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T20:03+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T18:53+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Unusual yellow warning for fog could cause longer journey times",
+      "description": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
+      "link": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T18:34+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "description": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T17:49+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "What is the threat to online security and how worried should we be?",
+      "description": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T17:33+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "description": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+      "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T17:17+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+      "description": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+      "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T17:14+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "The project mapping out NI's coastlines for future generations",
+      "description": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
+      "link": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T15:32+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "The Briefing Room",
+      "description": "David Aaronovitch looks at what's wrong with the UK's rental sector.",
+      "link": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T15:17+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T14:55+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
+      "description": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T12:36+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Where to spot Geminid meteor shower in the West",
+      "description": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December.",
+      "link": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T12:07+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Meet the people working to save NI's coastline from climate change",
+      "description": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+      "link": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T11:26+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "description": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T10:41+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "description": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T10:18+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T09:49+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "description": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+      "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T09:28+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T07:12+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "description": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:52+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "description": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:31+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "description": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:08+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+      "description": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+      "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:01+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "description": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+      "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T22:37+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+      "description": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
+      "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T21:35+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "description": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T14:48+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Warren Buffett: Not your average billionaire",
+      "description": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
+      "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T05:40+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "description": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T01:15+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Could hackers take control of your car?",
+      "description": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T00:49+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Tech Life",
+      "description": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T20:30+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "What in the World",
+      "description": "The impact clothing dupes have on their original creators",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T14:30+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Why are India and Pakistan in a dispute over Netflix?",
+      "description": "Pakistan has asked Netflix to suspend access to Indian-origin content streaming in the country in what is being seen as a retaliatory move after curbs in India.",
+      "link": "https://www.bbc.co.uk/news/videos/c6eq41xlrwvlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T14:23+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+      "description": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T07:33+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "India could get a bigger parliament - but will that make democracy stronger?",
+      "description": "India plans to expand parliament, but will more MPs strengthen democracy without reforms to ensure accountability and scrutiny?",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2vnz3vg5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T00:03+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "description": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+      "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T00:20+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Tech Now",
+      "description": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T01:00+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "The 'Tamasha queen' whose fans paid for a show that never happened",
+      "description": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
+      "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T00:50+00:00"
     }
   ],
-  "feeds_with_errors": []
+  "feeds_with_errors": [
+    "The Indian Express (India): HTTP Error 403: Forbidden",
+    "The Indian Express (Technology): HTTP Error 403: Forbidden",
+    "The Indian Express (Science): HTTP Error 403: Forbidden",
+    "The Indian Express (Business): HTTP Error 403: Forbidden"
+  ]
 }
