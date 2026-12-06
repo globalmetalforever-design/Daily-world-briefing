@@ -1,11 +1,99 @@
 {
-  "updated_at": "2026-12-06T13:38:32+00:00",
+  "updated_at": "2026-12-06T22:49:08+00:00",
   "items": [
     {
       "category": "World",
       "source": "BBC News",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "description": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T21:27+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "description": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T19:42+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Gambian president wins third term in tight election",
+      "description": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T18:53+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "description": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T18:46+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "description": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T18:02+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "description": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T17:18+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "description": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T17:18+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T16:45+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T16:45+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Business secretary warns against laws to slow AI development",
+      "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T14:43+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T14:08+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
       "title": "Surfer dies in shark attack in eastern Australia",
-      "description": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
+      "description": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
       "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-06T13:24+00:00"
     },
@@ -16,6 +104,14 @@
       "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
       "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-06T13:04+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "description": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T12:58+00:00"
     },
     {
       "category": "World",
@@ -32,14 +128,6 @@
       "description": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
       "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-06T12:09+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Business secretary warns against laws to slow AI development",
-      "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T11:56+00:00"
     },
     {
       "category": "Business",
@@ -108,7 +196,7 @@
     {
       "category": "Science",
       "source": "BBC News",
-      "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+      "title": "Cheetah cubs born as part of zoo breeding programme",
       "description": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
       "link": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-06T06:29+00:00"
@@ -466,14 +554,6 @@
       "published": "2026-12-04T14:52+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "What we know about deadly accident at Russian nuclear centre",
-      "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T14:19+00:00"
-    },
-    {
       "category": "Business",
       "source": "BBC News",
       "title": "Wall Street to launch all-night share trading",
@@ -706,14 +786,6 @@
       "published": "2026-12-03T10:41+00:00"
     },
     {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "description": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T10:18+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Record-breaking El Niño pushes global temperatures to new heights",
@@ -728,78 +800,6 @@
       "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
       "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-03T07:12+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "description": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-      "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T00:31+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "description": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T00:08+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-      "description": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
-      "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T00:01+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Warren Buffett: Not your average billionaire",
-      "description": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
-      "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T05:40+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "India wants a bigger parliament – but who wins, who loses?",
-      "description": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T01:15+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Could hackers take control of your car?",
-      "description": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T00:49+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "Tech Life",
-      "description": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T20:30+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "What in the World",
-      "description": "The impact clothing dupes have on their original creators",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T14:30+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "Why are India and Pakistan in a dispute over Netflix?",
-      "description": "Pakistan has asked Netflix to suspend access to Indian-origin content streaming in the country in what is being seen as a retaliatory move after curbs in India.",
-      "link": "https://www.bbc.co.uk/news/videos/c6eq41xlrwvlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T14:23+00:00"
     }
   ],
   "feeds_with_errors": [
