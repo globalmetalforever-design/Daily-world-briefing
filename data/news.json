@@ -1,6 +1,150 @@
 {
-  "updated_at": "2026-12-15T19:37:48+00:00",
+  "updated_at": "2026-12-16T09:13:03+00:00",
   "items": [
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "UK inflation rate remains at 3.6%",
+      "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T09:11+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Government to propose £150 fee on all households to fund BBC",
+      "description": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T09:09+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Tesco plans grocery deliveries by drone",
+      "description": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+      "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T07:44+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "description": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T07:42+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+      "description": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+      "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T07:41+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "description": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T06:21+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "description": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T05:55+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "description": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T05:53+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion",
+      "description": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T04:54+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "description": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T03:00+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T01:44+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+      "description": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
+      "link": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T00:42+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "description": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T00:25+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "description": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T00:23+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "description": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
+      "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T23:08+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T21:32+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Tech Life",
+      "description": "A music streaming platform is banning fully AI-generated content.",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T21:00+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Credit union closes as members' savings returned",
+      "description": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T20:12+00:00"
+    },
     {
       "category": "World",
       "source": "BBC News",
@@ -18,7 +162,7 @@
       "published": "2026-12-15T18:22+00:00"
     },
     {
-      "category": "Technology",
+      "category": "World",
       "source": "BBC News",
       "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
       "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
@@ -34,12 +178,12 @@
       "published": "2026-12-15T17:42+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T17:38+00:00"
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Mother of Henry Nowak's killer to be deported on 9 January",
+      "description": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T17:34+00:00"
     },
     {
       "category": "World",
@@ -60,17 +204,17 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "description": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T16:49+00:00"
     },
     {
-      "category": "Science",
+      "category": "World",
       "source": "BBC News",
-      "title": "Europe votes to develop independent astronaut programme",
-      "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "description": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T16:49+00:00"
     },
     {
@@ -120,6 +264,14 @@
       "description": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
       "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T15:06+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T14:46+00:00"
     },
     {
       "category": "Business",
@@ -186,6 +338,14 @@
       "published": "2026-12-15T12:51+00:00"
     },
     {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "PSL's big-money offers have 'rocked foundations' - Fleming",
+      "description": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T12:06+00:00"
+    },
+    {
       "category": "World",
       "source": "BBC News",
       "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
@@ -242,28 +402,12 @@
       "published": "2026-12-15T11:00+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "description": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T10:24+00:00"
-    },
-    {
       "category": "India",
       "source": "BBC News: India",
       "title": "Karan Johar on ending 'Koffee', single parenting and AI",
       "description": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
       "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T10:00+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T08:47+00:00"
     },
     {
       "category": "Business",
@@ -279,14 +423,6 @@
       "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
       "description": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
       "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T07:53+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "description": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-      "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T07:53+00:00"
     },
     {
@@ -314,8 +450,8 @@
       "published": "2026-12-15T04:14+00:00"
     },
     {
-      "category": "India",
-      "source": "BBC News: India",
+      "category": "Business",
+      "source": "BBC News",
       "title": "US signs trade deals with Vietnam and India at G20",
       "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
       "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
@@ -442,14 +578,6 @@
       "published": "2026-12-14T08:12+00:00"
     },
     {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "description": "IndiGo said its systems had been restored and operations were returning to normal.",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T07:54+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Landslip leaves 3ft cracks on fast-eroding coast",
@@ -490,14 +618,6 @@
       "published": "2026-12-13T23:34+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T19:02+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Rare species of spider found in Wales for the first time",
@@ -514,28 +634,12 @@
       "published": "2026-12-13T06:01+00:00"
     },
     {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "description": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T03:36+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Escaped tiger recaptured alive in India after a week on loose",
       "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
       "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-13T02:25+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "How to keep your parcels safe from thieves ahead of Christmas",
-      "description": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T01:30+00:00"
     },
     {
       "category": "India",
@@ -562,22 +666,6 @@
       "published": "2026-12-13T00:03+00:00"
     },
     {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T11:14+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Lego owner set to take over UK theme park giant",
-      "description": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T07:25+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Rare bats get £260,000 home renovation to protect species",
@@ -600,46 +688,6 @@
       "description": "A 72m Mahabharata scroll, with 68 miniature paintings, offers a rare glimpse into India's storytelling traditions of the 18th century.",
       "link": "https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-12T00:27+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "description": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T21:49+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T20:56+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "description": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-      "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T16:21+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "description": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-      "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T13:47+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "UK economy stalls in October but overall growth robust",
-      "description": "The economy failed to grow in October, which was weaker than analysts had expected.",
-      "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T10:07+00:00"
     },
     {
       "category": "Science",
@@ -672,14 +720,6 @@
       "description": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
       "link": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10T21:00+00:00"
-    },
-    {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "Second terminal to reopen at Holyhead Port in the new year",
-      "description": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
-      "link": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T12:09+00:00"
     },
     {
       "category": "Science",
@@ -760,46 +800,6 @@
       "description": "A combination of the two companies would have marked one of the largest mergers in history.",
       "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-07T14:50+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
-      "description": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
-      "link": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T09:15+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T00:28+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "The Pakistani dramas winning fans in India – despite the divide",
-      "description": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
-      "link": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T23:02+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "Tech Now",
-      "description": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T01:00+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-      "description": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T00:11+00:00"
     }
   ],
   "feeds_with_errors": [
