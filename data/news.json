@@ -1,29 +1,69 @@
 {
-  "updated_at": "2026-12-16T21:11:34+00:00",
+  "updated_at": "2026-12-17T06:03:02+00:00",
   "items": [
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "description": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T05:07+00:00"
+    },
     {
       "category": "World",
       "source": "BBC News",
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T20:46+00:00"
+      "published": "2026-12-17T04:43+00:00"
     },
     {
-      "category": "Business",
+      "category": "Technology",
       "source": "BBC News",
-      "title": "New BBC licence fee plan for every household set out by culture secretary",
-      "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T20:13+00:00"
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "description": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T03:28+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "description": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T02:23+00:00"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-      "description": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T19:26+00:00"
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "description": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T02:00+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T01:51+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "description": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T01:42+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "description": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T01:28+00:00"
     },
     {
       "category": "Technology",
@@ -31,7 +71,119 @@
       "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
       "description": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T19:05+00:00"
+      "published": "2026-12-17T01:19+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "description": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:59+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "UK to have warmest year ever in 2026, Met Office says",
+      "description": "This year is expected to beat the record average annual temperature for the second year in a row.",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:51+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "description": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:30+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:18+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "description": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:10+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "description": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:07+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "description": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T22:31+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "description": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T22:15+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "description": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:50+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "description": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:30+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:27+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+      "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:19+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "description": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:15+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "description": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T19:26+00:00"
     },
     {
       "category": "World",
@@ -56,14 +208,6 @@
       "description": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
       "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-16T17:45+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "description": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T16:54+00:00"
     },
     {
       "category": "Business",
@@ -104,14 +248,6 @@
       "description": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
       "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-16T15:46+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "description": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T14:30+00:00"
     },
     {
       "category": "World",
@@ -202,14 +338,6 @@
       "published": "2026-12-16T11:44+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T10:02+00:00"
-    },
-    {
       "category": "India",
       "source": "BBC News: India",
       "title": "Baker becomes IPL's most expensive England player",
@@ -240,14 +368,6 @@
       "description": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
       "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-16T07:42+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "description": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T07:38+00:00"
     },
     {
       "category": "Technology",
@@ -292,14 +412,6 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-      "description": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
-      "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T02:42+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
       "title": "G20 exposes rifts between Trump and allies on Russia",
       "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
       "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
@@ -330,14 +442,6 @@
       "published": "2026-12-16T00:23+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "description": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-      "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T00:07+00:00"
-    },
-    {
       "category": "Technology",
       "source": "BBC News",
       "title": "Watch: Trying out South Korea's free official AI chatbot",
@@ -354,28 +458,12 @@
       "published": "2026-12-15T21:00+00:00"
     },
     {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Credit union closes as members' savings returned",
-      "description": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T20:12+00:00"
-    },
-    {
       "category": "Technology",
       "source": "BBC News",
       "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
       "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
       "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T18:02+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T17:42+00:00"
     },
     {
       "category": "India",
@@ -530,20 +618,12 @@
       "published": "2026-12-15T06:11+00:00"
     },
     {
-      "category": "World",
+      "category": "Science",
       "source": "BBC News",
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
       "description": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
       "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T04:14+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T04:05+00:00"
     },
     {
       "category": "Business",
@@ -554,28 +634,20 @@
       "published": "2026-12-15T02:21+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
+      "category": "India",
+      "source": "BBC News: India",
       "title": "How India became the world's 'protest capital'",
       "description": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
       "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T00:31+00:00"
     },
     {
-      "category": "World",
+      "category": "Business",
       "source": "BBC News",
       "title": "Will the Nvidia scandal help rival chip makers?",
       "description": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
       "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T00:03+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-      "description": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-      "link": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T23:08+00:00"
     },
     {
       "category": "Business",
@@ -594,46 +666,6 @@
       "published": "2026-12-14T19:30+00:00"
     },
     {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-      "description": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T17:52+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "description": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T15:57+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Trade wars, real wars and the economics of the G20",
-      "description": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-      "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T15:44+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "description": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T12:53+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "description": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T12:31+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Geminid meteor shower peaks in one of the most active displays of the year",
@@ -648,14 +680,6 @@
       "description": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
       "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-14T01:09+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Should I ask my family to pay towards Christmas dinner?",
-      "description": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T00:01+00:00"
     },
     {
       "category": "India",
@@ -696,14 +720,6 @@
       "description": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
       "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-13T00:03+00:00"
-    },
-    {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "Rare bats get £260,000 home renovation to protect species",
-      "description": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T07:12+00:00"
     },
     {
       "category": "Technology",
@@ -778,28 +794,12 @@
       "published": "2026-12-10T00:00+00:00"
     },
     {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "Scotland's climate risk outpacing preparedness, advisors warn",
-      "description": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T06:04+00:00"
-    },
-    {
       "category": "India",
       "source": "BBC News: India",
       "title": "A resurgence for the soap that grows on trees",
       "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
       "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-09T00:00+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "Tech Life",
-      "description": "AI is helping to provide essential government services to the people of Ukraine.",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T21:00+00:00"
     }
   ],
   "feeds_with_errors": [
