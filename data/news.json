@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-17T15:10:31+00:00",
+  "updated_at": "2026-12-17T20:37:14+00:00",
   "items": [
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "description": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T19:29+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Christmas joy for Poundland workers after jobs are saved",
+      "description": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
+      "link": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T18:35+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "description": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T18:26+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "description": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T17:46+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "BBC Inside Science",
+      "description": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think",
+      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T17:00+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T16:38+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "description": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+      "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T16:30+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T15:55+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "description": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T15:54+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T15:34+00:00"
+    },
     {
       "category": "World",
       "source": "BBC News",
@@ -16,14 +96,6 @@
       "description": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
       "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T14:42+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "description": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T14:19+00:00"
     },
     {
       "category": "Business",
@@ -64,14 +136,6 @@
       "description": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
       "link": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T13:35+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T13:27+00:00"
     },
     {
       "category": "Technology",
@@ -124,23 +188,7 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "description": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-      "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T10:59+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-      "description": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T10:55+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
       "description": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
       "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T10:12+00:00"
@@ -160,14 +208,6 @@
       "description": "The charity Caring Cooks says an increasing number of working families are asking for support.",
       "link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T09:36+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Nigeria hit by nationwide blackout after power grid collapse",
-      "description": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T09:33+00:00"
     },
     {
       "category": "India",
@@ -290,14 +330,6 @@
       "published": "2026-12-17T01:19+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "description": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T00:59+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "2026 expected to be UK's warmest year on record, Met Office says",
@@ -314,7 +346,7 @@
       "published": "2026-12-17T00:30+00:00"
     },
     {
-      "category": "World",
+      "category": "Technology",
       "source": "BBC News",
       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
       "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
@@ -514,14 +546,6 @@
       "published": "2026-12-15T21:00+00:00"
     },
     {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T18:02+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Europe votes to develop independent astronaut programme",
@@ -544,14 +568,6 @@
       "description": "How, when and where can I best view the Ursid meteor shower?",
       "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T16:26+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Mis-sold car finance scheme scrapped - what happens now?",
-      "description": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
-      "link": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T15:22+00:00"
     },
     {
       "category": "Science",
@@ -580,14 +596,6 @@
     {
       "category": "India",
       "source": "BBC News: India",
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "description": "Global standards on aircraft accident investigations require countries to make reports public.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:29+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
       "title": "Watch: Massive search operation after mine explosion in West Bengal",
       "description": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
       "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
@@ -600,14 +608,6 @@
       "description": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
       "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T10:00+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-      "description": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T08:44+00:00"
     },
     {
       "category": "Science",
