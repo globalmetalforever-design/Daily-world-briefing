@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-19T19:52:22+00:00",
+  "updated_at": "2026-12-19T23:09:19+00:00",
   "items": [
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T23:05+00:00"
+    },
+    {
+      "category": "India",
+      "source": "The Indian Express",
+      "title": "BJP, Opposition set Winter Session stage; all-party meet today",
+      "description": "P1-BJP new-3col",
+      "link": "https://indianexpress.com/article/india/bjp-nitin-nabin-narendra-modi-amit-shah-congress-opposition-parliament-winter-session-stage-all-party-meet-today-sir-11013178/",
+      "published": "2026-12-19T22:50+00:00"
+    },
+    {
+      "category": "India",
+      "source": "The Indian Express",
+      "title": "Jalsa ownership row: Ramola Bachchan takes complaint against Jaya to Rajya Sabha",
+      "description": "P1-Jasla-3col",
+      "link": "https://indianexpress.com/article/india/amitabh-jalsa-ownership-row-ramola-bachchan-complaint-against-jaya-rajya-sabha-11013175/",
+      "published": "2026-12-19T22:32+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T20:38+00:00"
+    },
     {
       "category": "Science",
       "source": "BBC News",
@@ -92,7 +124,7 @@
     {
       "category": "India",
       "source": "The Indian Express",
-      "title": "Delhi Police registers FIR against Sonia Gandhi after court order over illegal voter list enrolment",
+      "title": "Voter roll vs citizenship row: FIR lodged against Sonia after Delhi court order, Congress calls it vendetta",
       "description": "sonia-gandhi-express-photo_20261124184725.jpg",
       "link": "https://indianexpress.com/article/india/delhi-police-registers-fir-against-sonia-gandhi-after-court-order-over-illegal-voter-list-enrolment-11012989/",
       "published": "2026-12-19T13:56+00:00"
@@ -490,14 +522,6 @@
       "published": "2026-12-18T21:26+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T19:55+00:00"
-    },
-    {
       "category": "India",
       "source": "The Indian Express",
       "title": "Centre betraying trust of J&K people time and again: Farooq Abdullah after L-G nominations",
@@ -776,30 +800,6 @@
       "description": "Air India (2).jpg",
       "link": "https://indianexpress.com/article/business/aviation/air-india-launches-first-international-flight-indigenous-saf-iocl-panipat-2026-11011292/",
       "published": "2026-12-18T08:22+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T08:12+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘Demonic forces’ watching Hindu rise will meet their end in India: RSS chief Bhagwat",
-      "description": "mohan bhagwat",
-      "link": "https://indianexpress.com/article/india/rss-chief-mohan-bhagwat-world-hindu-congress-vishwaguru-11011253/",
-      "published": "2026-12-18T08:02+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T07:48+00:00"
     }
   ],
   "feeds_with_errors": []
