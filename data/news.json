@@ -1,13 +1,133 @@
 {
-  "updated_at": "2026-12-18T20:35:44+00:00",
+  "updated_at": "2026-12-19T05:24:32+00:00",
   "items": [
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "description": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T05:13+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T04:47+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T03:33+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T03:10+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T01:58+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Tech Now",
+      "description": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T01:00+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
       "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T20:23+00:00"
+      "published": "2026-12-19T00:33+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:28+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "description": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:16+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:12+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "description": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+      "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:01+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T23:54+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+      "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T23:01+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "description": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T23:01+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Gas bills to rise by £237 a year from January",
+      "description": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T21:26+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T21:18+00:00"
     },
     {
       "category": "World",
@@ -26,22 +146,6 @@
       "published": "2026-12-18T19:55+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "description": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-      "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T19:09+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T18:22+00:00"
-    },
-    {
       "category": "Technology",
       "source": "BBC News",
       "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -58,20 +162,12 @@
       "published": "2026-12-18T17:01+00:00"
     },
     {
-      "category": "World",
+      "category": "Technology",
       "source": "BBC News",
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T16:25+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "description": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T16:24+00:00"
     },
     {
       "category": "Business",
@@ -96,14 +192,6 @@
       "description": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
       "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T15:20+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "US man who faced nine execution dates told by judge he can walk free from court",
-      "description": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T14:43+00:00"
     },
     {
       "category": "World",
@@ -138,7 +226,7 @@
       "published": "2026-12-18T12:49+00:00"
     },
     {
-      "category": "World",
+      "category": "Science",
       "source": "BBC News",
       "title": "Eight people die as floods hit Tanzania's main city",
       "description": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
@@ -186,7 +274,7 @@
       "published": "2026-12-18T08:12+00:00"
     },
     {
-      "category": "World",
+      "category": "Business",
       "source": "BBC News",
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
@@ -234,14 +322,6 @@
       "published": "2026-12-18T06:03+00:00"
     },
     {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "'Judge me on the cost of living' says PM",
-      "description": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
-      "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T06:00+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
@@ -266,23 +346,7 @@
       "published": "2026-12-18T00:42+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-      "description": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T00:34+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-      "description": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T00:17+00:00"
-    },
-    {
-      "category": "World",
+      "category": "Technology",
       "source": "BBC News",
       "title": "Amazon versus Walmart – the race for faster delivery",
       "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
@@ -546,14 +610,6 @@
       "published": "2026-12-17T00:01+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-      "description": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-      "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T21:30+00:00"
-    },
-    {
       "category": "Business",
       "source": "BBC News",
       "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
@@ -744,62 +800,6 @@
       "description": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
       "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11T06:02+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "India-Bangladesh water treaty expires with no deal in sight",
-      "description": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T00:42+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Why packaging is becoming collectable",
-      "description": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T00:02+00:00"
-    },
-    {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "BBC Inside Science",
-      "description": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T21:00+00:00"
-    },
-    {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
-      "description": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T11:22+00:00"
-    },
-    {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-      "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T00:27+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "description": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
-      "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T00:00+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "A resurgence for the soap that grows on trees",
-      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T00:00+00:00"
     }
   ],
   "feeds_with_errors": [
