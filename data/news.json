@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T20:08:58+00:00",
+  "updated_at": "2026-12-20T23:39:41+00:00",
   "items": [
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T22:19+00:00"
+    },
     {
       "category": "Science",
       "source": "BBC News",
@@ -32,14 +40,6 @@
       "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
       "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T16:23+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T15:50+00:00"
     },
     {
       "category": "World",
@@ -686,7 +686,7 @@
       "source": "BBC News",
       "title": "Tech Life",
       "description": "A music streaming platform is banning fully AI-generated content.",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_news_internet?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T21:00+00:00"
     },
     {
