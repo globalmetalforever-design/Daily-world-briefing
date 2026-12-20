@@ -1,6 +1,94 @@
 {
-  "updated_at": "2026-12-20T05:14:49+00:00",
+  "updated_at": "2026-12-20T14:37:40+00:00",
   "items": [
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "In a televised speech, the group's leader, Naim Qassem, called for the expulsion of the US ambassador.",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T14:24+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T13:11+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Jordan executes three men over deadly church shooting",
+      "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T11:32+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T11:14+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T09:37+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+      "description": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+      "link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T09:23+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "BBQ was used to heat home, fire service says",
+      "description": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T07:40+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Ancient woodland purchase expands nature reserve",
+      "description": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T07:05+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "The food banks relieving Christmas anxiety",
+      "description": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T06:47+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T05:26+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T04:15+00:00"
+    },
     {
       "category": "World",
       "source": "BBC News",
@@ -44,10 +132,10 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Police officers injured as Israel anti-government protests turn violent",
-      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:05+00:00"
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:16+00:00"
     },
     {
       "category": "World",
@@ -106,20 +194,12 @@
       "published": "2026-12-19T15:59+00:00"
     },
     {
-      "category": "World",
+      "category": "Science",
       "source": "BBC News",
       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
       "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T13:01+00:00"
-    },
-    {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "Designs sought for new public art trail",
-      "description": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T11:22+00:00"
     },
     {
       "category": "Business",
@@ -130,28 +210,12 @@
       "published": "2026-12-19T09:01+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "US says thousands of Somali refugees could be deported",
-      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T07:27+00:00"
-    },
-    {
       "category": "Business",
       "source": "BBC News",
       "title": "Is it still affordable to study in Bristol?",
       "description": "Students explain how they cope with life one of the UK's least affordable places to rent.",
       "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T07:20+00:00"
-    },
-    {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "The growing appeal of a handmade Christmas",
-      "description": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T07:15+00:00"
     },
     {
       "category": "Business",
@@ -168,22 +232,6 @@
       "description": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
       "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T06:39+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T05:13+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T04:47+00:00"
     },
     {
       "category": "World",
@@ -218,36 +266,12 @@
       "published": "2026-12-19T00:16+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T00:12+00:00"
-    },
-    {
       "category": "India",
       "source": "BBC News: India",
       "title": "A little boy's thank you letter takes this Indian film to Oscars",
       "description": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
       "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T00:01+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-      "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T23:01+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Gas bills to rise by £237 a year from January",
-      "description": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
-      "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T21:26+00:00"
     },
     {
       "category": "Technology",
@@ -570,28 +594,12 @@
       "published": "2026-12-17T03:28+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T01:51+00:00"
-    },
-    {
       "category": "India",
       "source": "BBC News: India",
       "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
       "description": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
       "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T01:42+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "description": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T01:19+00:00"
     },
     {
       "category": "Science",
@@ -616,14 +624,6 @@
       "description": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
       "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T00:01+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-      "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T21:27+00:00"
     },
     {
       "category": "Business",
