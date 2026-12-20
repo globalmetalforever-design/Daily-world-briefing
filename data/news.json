@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-19T23:09:19+00:00",
+  "updated_at": "2026-12-20T05:14:49+00:00",
   "items": [
     {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T02:00+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T01:15+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:49+00:00"
+    },
+    {
       "category": "Technology",
+      "source": "BBC News",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:40+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "description": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:17+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:05+00:00"
+    },
+    {
+      "category": "World",
       "source": "BBC News",
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
@@ -10,25 +58,9 @@
       "published": "2026-12-19T23:05+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "BJP, Opposition set Winter Session stage; all-party meet today",
-      "description": "P1-BJP new-3col",
-      "link": "https://indianexpress.com/article/india/bjp-nitin-nabin-narendra-modi-amit-shah-congress-opposition-parliament-winter-session-stage-all-party-meet-today-sir-11013178/",
-      "published": "2026-12-19T22:50+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Jalsa ownership row: Ramola Bachchan takes complaint against Jaya to Rajya Sabha",
-      "description": "P1-Jasla-3col",
-      "link": "https://indianexpress.com/article/india/amitabh-jalsa-ownership-row-ramola-bachchan-complaint-against-jaya-rajya-sabha-11013175/",
-      "published": "2026-12-19T22:32+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T20:38+00:00"
@@ -66,30 +98,6 @@
       "published": "2026-12-19T17:22+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "India rejects Pakistan’s claim over ‘civilian killing’ at border: ‘Intruder opened fire first’",
-      "description": "BSF_6b493b",
-      "link": "https://indianexpress.com/article/india/bsf-rejects-pakistan-mofa-allegations-dec-17-border-incident-drugs-rangers-11013108/",
-      "published": "2026-12-19T17:22+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘Your land, culture, traditions are for sale’: Rahul Gandhi’s broadside against BJP in Goa",
-      "description": "Rahul Gandhi Mapusa",
-      "link": "https://indianexpress.com/article/india/rahul-gandhi-goa-speech-section-39a-land-row-cash-for-jobs-pramod-sawant-11013099/",
-      "published": "2026-12-19T17:05+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Christmas shoppers ambushed in Manipur’s Kangpokpi; one dead, 2 injured",
-      "description": "delhi police 3",
-      "link": "https://indianexpress.com/article/india/kuki-zo-woman-killed-two-injured-in-manipur-kangpokpi-ambush-parallel-firing-at-sinakeithei-ukhrul-11013091/",
-      "published": "2026-12-19T16:47+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -98,92 +106,12 @@
       "published": "2026-12-19T15:59+00:00"
     },
     {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "Essar Ports wins Rs 8,000-crore Dadri logistics hub project",
-      "description": "essar group file photo express",
-      "link": "https://indianexpress.com/article/business/essar-ports-dadri-logistics-hub-greater-noida-11013048/",
-      "published": "2026-12-19T15:39+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "In Ladakh, a protected Himalayan ibex was hunted. Five people are now under arrest",
-      "description": "himalayan ibex",
-      "link": "https://indianexpress.com/article/india/ladakh-police-arrest-five-himalayan-ibex-poaching-yulchung-leh-11013042/",
-      "published": "2026-12-19T15:36+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Congress looks to Haridwar to challenge BJP in Uttarakhand, but Kharge’s absence takes centre stage",
-      "description": "kharge",
-      "link": "https://indianexpress.com/article/india/fog-grounds-mallikarjun-kharge-greater-noida-misses-uttarakhand-roorkee-rally-sabotage-claims-11013026/",
-      "published": "2026-12-19T14:47+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Voter roll vs citizenship row: FIR lodged against Sonia after Delhi court order, Congress calls it vendetta",
-      "description": "sonia-gandhi-express-photo_20261124184725.jpg",
-      "link": "https://indianexpress.com/article/india/delhi-police-registers-fir-against-sonia-gandhi-after-court-order-over-illegal-voter-list-enrolment-11012989/",
-      "published": "2026-12-19T13:56+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘Sheer political vendetta’: Congress on court order to file FIR against Sonia Gandhi",
-      "description": "sonia gandhi file photo",
-      "link": "https://indianexpress.com/article/india/sonia-gandhi-fir-congress-political-vendetta-11012952/",
-      "published": "2026-12-19T13:13+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
       "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T13:01+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Wildlife board panel asks tiger authority to frame telecom infra rules for tiger cores",
-      "description": "Vandalur-Tiger-2_20261212072205.jpg",
-      "link": "https://indianexpress.com/article/india/sc-nbwl-asks-ntca-frame-guidelines-4g-mobile-towers-tiger-reserves-11012938/",
-      "published": "2026-12-19T12:57+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘They will run a tractor over J&K’: Mehbooba backs NC on nominations, questions Omar’s silence",
-      "description": "mehbooba mufti express file photo",
-      "link": "https://indianexpress.com/article/india/jk-assembly-nominations-mehbooba-mufti-pdp-nc-support-11012923/",
-      "published": "2026-12-19T12:45+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "IRDAI slaps Rs 3-crore penalty on Bajaj General Insurance for regulatory violations",
-      "description": "IRDA",
-      "link": "https://indianexpress.com/article/business/irdai-fines-bajaj-general-insurance-rs-3-crore-bajaj-finance-float-violations-11012922/",
-      "published": "2026-12-19T12:38+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T12:37+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Retired DSP’s son found dead at Bihar Congress MP Tariq Anwar’s Patna residence",
-      "description": "bihar-police_20250312214646_20250615191405_20250827213606_20251209202634_20260214194348_20260309210138_20260618203233_20260730204155_20260802191427_20260915204742_20260921190833_20261013175443_20261219101711.jpg",
-      "link": "https://indianexpress.com/article/india/retired-police-officer-son-found-dead-at-congress-mp-tariq-anwar-guest-house-in-patna-bihar-11012886/",
-      "published": "2026-12-19T11:48+00:00"
     },
     {
       "category": "Science",
@@ -195,51 +123,11 @@
     },
     {
       "category": "Business",
-      "source": "The Indian Express",
-      "title": "No more queues: Goa CM Pramod Sawant launches AI citizen help kiosk on Goa Liberation Day",
-      "description": "imagwe",
-      "link": "https://indianexpress.com/article/business/sponsored-business/no-more-queues-goa-cm-pramod-sawant-launches-ai-citizen-help-kiosk-on-goa-liberation-day-11012829/",
-      "published": "2026-12-19T11:19+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Visually impaired students booked amid laptop, scholarship standoff in Dehradun",
-      "description": "police file photo express",
-      "link": "https://indianexpress.com/article/india/dehradun-visually-impaired-students-protest-fir-11012805/",
-      "published": "2026-12-19T10:30+00:00"
-    },
-    {
-      "category": "Business",
       "source": "BBC News",
       "title": "Late Christmas shopping surge 'essential' says retail association",
       "description": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
       "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T09:01+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "The Indian Express",
-      "title": "OpenAI rolls out GPT-Live-1.2 with improved voice and video capabilities",
-      "description": "OpenAI GPT‑Live‑1.2",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/openai-rolls-out-gpt-live-1-2-with-improved-voice-and-video-capabilities-11012711/",
-      "published": "2026-12-19T08:57+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Tamil Nadu had the laws, inspectors and warnings. A new government report reveals how 18 migrant workers died anyway",
-      "description": "migrant",
-      "link": "https://indianexpress.com/article/india/tamil-nadu-ammonia-leak-tiruvallur-ngt-report-migrant-workers-11012604/",
-      "published": "2026-12-19T08:46+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "BJP fumes over Rahul Gandhi’s ‘Rs 1.65 lakh shoes’ jibe at PM Modi: ‘Wants to be in news’",
-      "description": "Rahul Gandhi",
-      "link": "https://indianexpress.com/article/india/bjp-fumes-over-rahul-gandhis-rs-1-65-lakh-shoes-jibe-at-pm-modi-wants-to-be-in-news-11012663/",
-      "published": "2026-12-19T08:22+00:00"
     },
     {
       "category": "World",
@@ -258,28 +146,12 @@
       "published": "2026-12-19T07:20+00:00"
     },
     {
-      "category": "Technology",
-      "source": "The Indian Express",
-      "title": "‘AI is going too fast’: Google researcher quits, warns safety research is falling behind",
-      "description": "Neel Nanda Google Researcher",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/ai-is-going-too-fast-google-researcher-quits-warns-safety-research-is-falling-behind-11012574/",
-      "published": "2026-12-19T07:18+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "The growing appeal of a handmade Christmas",
       "description": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
       "link": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T07:15+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Ten days after wedding, Bihar woman plots husband’s murder with boyfriend",
-      "description": "bihar (5)",
-      "link": "https://indianexpress.com/article/india/kishanganj-newlywed-murder-bihar-police-arrest-bride-husband-stabbing-11012564/",
-      "published": "2026-12-19T07:12+00:00"
     },
     {
       "category": "Business",
@@ -298,36 +170,12 @@
       "published": "2026-12-19T06:39+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out",
-      "description": "Rescue operations at Chinakuri",
-      "link": "https://indianexpress.com/article/india/india-news-live-updates-19-december-2026-delhi-mumbai-lucknow-weather-up-punjab-election-cm-kamal-yojana-up-aadhaar-11012419/",
-      "published": "2026-12-19T05:22+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T05:13+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "Canadian opposition leaders question $250 billion investment commitment under India deal",
-      "description": "PM Modi In Canada's Ottawa",
-      "link": "https://indianexpress.com/article/business/canadian-opposition-leaders-question-250-billion-investment-commitment-under-india-pm-modi-deal-11012434/",
-      "published": "2026-12-19T04:54+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Gold Rate Today, December 19: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-      "description": "gold prices",
-      "link": "https://indianexpress.com/article/india/gold-rate-today-december-19-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11012423/",
-      "published": "2026-12-19T04:53+00:00"
     },
     {
       "category": "World",
@@ -338,68 +186,12 @@
       "published": "2026-12-19T04:47+00:00"
     },
     {
-      "category": "Technology",
-      "source": "The Indian Express",
-      "title": "Oura Ring 5 review: What a ring taught me about my sleep debt",
-      "description": "Oura Ring 5 review",
-      "link": "https://indianexpress.com/article/technology/tech-reviews/oura-ring-5-review-battery-life-sleep-readiness-price-india-11012382/",
-      "published": "2026-12-19T04:31+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T03:33+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "‘Global investors do not look at growth prospects only’: Wendy Cheong of Moody’s",
-      "description": "Wendy Cheong (1)",
-      "link": "https://indianexpress.com/article/business/global-investors-do-not-look-at-growth-prospects-only-wendy-cheong-of-moodys-11012051/",
-      "published": "2026-12-19T02:00+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
       "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T01:58+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "The Indian Express",
-      "title": "OpenAI researchers struggle to track decisions made by AI agents during experiments",
-      "description": "openai",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/openai-researchers-struggle-to-track-decisions-made-by-ai-agents-during-experiments-11012206/",
-      "published": "2026-12-19T01:43+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘Foreigners can’t decide who governs India’: Amit Shah on voter roll revision",
-      "description": "nodal-shah-4cols",
-      "link": "https://indianexpress.com/article/india/amit-shah-world-hindu-congress-detect-delete-deport-infiltrators-voter-rolls-11012036/",
-      "published": "2026-12-19T01:30+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "The Indian Express",
-      "title": "Nonprofits need to use AI to listen, learn, and act: Anand Rajan, founder, Apurva.ai",
-      "description": "Anand Rajan, Founder, Apurva.ai",
-      "link": "https://indianexpress.com/article/technology/tech-news-technology/apurva-ai-anand-rajan-digital-people-infrastructure-nonprofits-interview-11011666/",
-      "published": "2026-12-19T01:30+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Birthday trip to Punjab ends in tragedy for 3 Jammu medical college students",
-      "description": "omar-abdullah-2_20260819080634_20261004214654_20261128204856_20261208093205_20261218203931.jpg",
-      "link": "https://indianexpress.com/article/india/kathua-medical-college-mourns-trio-killed-in-fog-related-mishap-11012089/",
-      "published": "2026-12-19T01:18+00:00"
     },
     {
       "category": "World",
@@ -416,22 +208,6 @@
       "description": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
       "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T01:00+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Posed in MLA seats, flaunted stolen cushion: 21 Chhattisgarh Assembly intruders are now caught",
-      "description": "Sarva Adivasi Samaj Stages A Gherao Protest In Raipur",
-      "link": "https://indianexpress.com/article/india/21-arrested-for-storming-vandalising-chhattisgarh-assembly-11012084/",
-      "published": "2026-12-19T00:49+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T00:28+00:00"
     },
     {
       "category": "World",
@@ -451,51 +227,11 @@
     },
     {
       "category": "India",
-      "source": "The Indian Express",
-      "title": "‘More people are developing dementia because of air pollution’: Dr Randeep Guleria, former director of AIIMS",
-      "description": "aaa",
-      "link": "https://indianexpress.com/article/india/more-people-are-developing-dementia-because-of-air-pollution-dr-randeep-guleria-former-director-of-aiims-11012134/",
-      "published": "2026-12-19T00:09+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Deported from Baku, Jhanvi sent to NIA custody with Lawrence gang member",
-      "description": "Rohtak shootout accused deported from Azerbaijan",
-      "link": "https://indianexpress.com/article/india/deported-from-baku-jhanvi-sent-to-nia-custody-with-lawrence-gang-member-11012139/",
-      "published": "2026-12-19T00:07+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
+      "source": "BBC News: India",
       "title": "A little boy's thank you letter takes this Indian film to Oscars",
       "description": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
       "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T00:01+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "India, US navies sign pact for submarine rescue assistance",
-      "description": "Indian Navy, US Navy sign mutual submarine rescue MoA in Washington",
-      "link": "https://indianexpress.com/article/india/india-us-navies-sign-pact-for-submarine-rescue-assistance-11012135/",
-      "published": "2026-12-18T23:57+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Horizon Europe Framework: €93.5 bn EU fund opens doors to Indian research and innovation",
-      "description": "PM-Modi-in-EU.jpg_20261218235400.jpeg",
-      "link": "https://indianexpress.com/article/india/horizon-europe-framework-fta-plus-india-to-get-eu-fund-for-research-innovation-from-jan-11012140/",
-      "published": "2026-12-18T23:54+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Only a quarter of over 650 ‘antiquities’ returned by US are antiquities: ASI report",
-      "description": "Archaeological-Survey-of-India",
-      "link": "https://indianexpress.com/article/india/antiquities-returned-by-us-less-than-100-years-old-archaeological-survey-of-india-report-11012121/",
-      "published": "2026-12-18T23:11+00:00"
     },
     {
       "category": "World",
@@ -507,27 +243,11 @@
     },
     {
       "category": "Business",
-      "source": "The Indian Express",
-      "title": "Bengal mine, hit by blast, went to arm of firm that faced a temporary ban",
-      "description": "P1-Chinakuri-3col_40fd48",
-      "link": "https://indianexpress.com/article/business/bengal-asansol-mine-blast-arm-of-firm-that-faced-temporary-ban-11012120/",
-      "published": "2026-12-18T22:59+00:00"
-    },
-    {
-      "category": "Business",
       "source": "BBC News",
       "title": "Gas bills to rise by £237 a year from January",
       "description": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
       "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T21:26+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Centre betraying trust of J&K people time and again: Farooq Abdullah after L-G nominations",
-      "description": "farooq-abdullah-file-photo_20261218183749.jpg",
-      "link": "https://indianexpress.com/article/india/centre-betraying-trust-jammu-and-kashmir-farooq-abdullah-l-g-nominations-11012022/",
-      "published": "2026-12-18T18:38+00:00"
     },
     {
       "category": "Technology",
@@ -554,30 +274,6 @@
       "published": "2026-12-18T16:25+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘You talk, I listen’: Jobs, land and drugs on agenda for Rahul Gandhi’s Goa youth outreach",
-      "description": "Rahul Gandhi (1)",
-      "link": "https://indianexpress.com/article/india/rahul-gandhi-goa-liberation-day-chhatron-ki-goonj-mapusa-2027-assembly-polls-11011953/",
-      "published": "2026-12-18T16:16+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Will raise tribal unrest, inflation, electoral discrepancies during Winter Session: Congress",
-      "description": "INC",
-      "link": "https://indianexpress.com/article/india/congress-to-raise-nationwide-tribal-anger-electoral-process-assault-inflation-in-shortest-winter-session-11011917/",
-      "published": "2026-12-18T15:34+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Modi, Eisenkot agree to strengthen ties in first phone call after change of guards in Israel",
-      "description": "gadi eisenkot modi express photo",
-      "link": "https://indianexpress.com/article/india/narendra-modi-gadi-eisenkot-phone-call-india-israel-ties-11011903/",
-      "published": "2026-12-18T15:26+00:00"
-    },
-    {
       "category": "Technology",
       "source": "BBC News",
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
@@ -586,68 +282,12 @@
       "published": "2026-12-18T15:20+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘Meta will pay a price with us’: Rahul Gandhi’s big attack on social media giant",
-      "description": "Rahul Gandhi",
-      "link": "https://indianexpress.com/article/india/rahul-gandhi-withheld-in-india-conclave-meta-hijacked-social-media-censorship-11011884/",
-      "published": "2026-12-18T14:50+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "RBI Governor favours continued tightening as inflation risks persist: MPC minutes",
-      "description": "Sanjay Malhotra",
-      "link": "https://indianexpress.com/article/business/rbi-mpc-minutes-sanjay-malhotra-repo-rate-6-percent-inflation-tightening-11011856/",
-      "published": "2026-12-18T14:27+00:00"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
       "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
       "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T14:21+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Shootout in Goa, arrest in Gwalior: Money trail leads cops to Lawrence gang member in MP",
-      "description": "Sandip Chauhan express photo",
-      "link": "https://indianexpress.com/article/india/goa-casino-firing-sandip-chauhan-arrest-gwalior-lawrence-bishnoi-11011855/",
-      "published": "2026-12-18T14:21+00:00"
-    },
-    {
-      "category": "Technology",
-      "source": "The Indian Express",
-      "title": "Adobe launches new tools to help businesses adapt to AI-powered online shopping",
-      "description": "Adobe features for enterprises",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/adobe-launches-new-tools-to-help-businesses-adapt-to-ai-powered-online-shopping-11011832/",
-      "published": "2026-12-18T14:03+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "No AI companions for children, doomscrolling: India weighs sweeping curbs",
-      "description": "aI",
-      "link": "https://indianexpress.com/article/business/no-ai-companions-doomscrolling-india-proposes-sweeping-social-media-curbs-kids-11011829/",
-      "published": "2026-12-18T13:49+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "The curious case of Vijay’s red Scorpios",
-      "description": "Vijay",
-      "link": "https://indianexpress.com/article/india/tamil-nadu-cm-vijay-red-scorpio-suvs-mlas-allowance-dmk-boycott-accident-11011765/",
-      "published": "2026-12-18T13:09+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "Amid extension buzz, MNRE rules out blanket extension of solar cell sourcing deadline",
-      "description": "solar-1",
-      "link": "https://indianexpress.com/article/business/no-blanket-extension-for-domestic-solar-cell-mandate-mnre-waaree-premier-energies-stocks-fall-11011745/",
-      "published": "2026-12-18T12:40+00:00"
     },
     {
       "category": "Science",
@@ -666,68 +306,12 @@
       "published": "2026-12-18T12:20+00:00"
     },
     {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "5 minutes, 73 stab wounds: The brutal murder of Telangana Congress’s vice-president’s brother",
-      "description": "Telangana Congress Vice President Basavaraju Saraiah",
-      "link": "https://indianexpress.com/article/india/basavaraju-kumaraswamy-brother-telangana-congress-saraiah-stabbed-to-death-11011706/",
-      "published": "2026-12-18T12:15+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "You don’t need a job in Europe to live there: how the Portugal Digital Nomad Visa works",
-      "description": "image",
-      "link": "https://indianexpress.com/article/business/sponsored-business/you-dont-need-a-job-in-europe-to-live-there-how-the-portugal-digital-nomad-visa-works-11011296/",
-      "published": "2026-12-18T12:00+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘English New Year’: In Odisha’s government offices, January 1 is no cause for celebration",
-      "description": "mohan charan majhi",
-      "link": "https://indianexpress.com/article/india/odisha-bans-new-year-celebrations-government-offices-mohan-charan-majhi-11011631/",
-      "published": "2026-12-18T11:34+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Ursid meteor shower to light up the night sky this week",
       "description": "How, when and where can I best view the Ursid meteor shower?",
       "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T11:23+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "India ‘accepted’ 17% tariffs in US trade deal: Piyush Goyal explains why",
-      "description": "Piyush Goyal",
-      "link": "https://indianexpress.com/article/business/piyush-goyal-india-us-trade-deal-17-percent-tariffs-canada-investment-11011593/",
-      "published": "2026-12-18T11:19+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Ekta Kapoor firing: Man, a saree shop worker who helped survey Balaji Telefilms office, held",
-      "description": "Ekta Kapoor case third accused",
-      "link": "https://indianexpress.com/article/india/ekta-kapoor-balaji-telefilms-firing-badlapur-saree-shop-owner-recce-11011566/",
-      "published": "2026-12-18T11:02+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "‘India was of Hindus and will remain so… we need to be unapologetic’: Assam CM Himanta",
-      "description": "Himanta",
-      "link": "https://indianexpress.com/article/india/himanta-biswa-sarma-assam-hindu-population-decline-mumbai-11011507/",
-      "published": "2026-12-18T10:37+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "The Indian Express",
-      "title": "Government to meet FY27 dividend, divestment aim of Rs 1.5 lakh cr even without IDBI Bank sale",
-      "description": "IDBI-file-photo_20261218094344.jpg",
-      "link": "https://indianexpress.com/article/business/government-disinvestment-target-idbi-bank-iifcl-ipo-2026-27-11011415/",
-      "published": "2026-12-18T10:29+00:00"
     },
     {
       "category": "Business",
@@ -738,69 +322,490 @@
       "published": "2026-12-18T10:28+00:00"
     },
     {
-      "category": "Technology",
-      "source": "The Indian Express",
-      "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia",
-      "description": "Mistral",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/",
-      "published": "2026-12-18T10:26+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Jharkhand Minister Deepak Birua, who was airlifted from Ranchi to Mumbai for treatment, dies at 58",
-      "description": "Deepak Birua passes away",
-      "link": "https://indianexpress.com/article/india/jharkhand-minister-and-four-time-chaibasa-mla-deepak-birua-dies-at-58-in-mumbais-kokilaben-hospital-after-his-health-deteriorated-11011456/",
-      "published": "2026-12-18T10:19+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Congress targets PM Modi over ‘calfskin’ shoes; Rahul Gandhi questions Mohan Bhagwat",
-      "description": "rahul-gandhi-2.jpg_20261213151418.jpeg",
-      "link": "https://indianexpress.com/article/india/congress-targets-pm-modi-calfskin-shoes-rahul-gandhi-mohan-bhagwat-11011489/",
-      "published": "2026-12-18T10:12+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Kerala’s twin Catholic priests, already in eye of storm, now face another FIR",
-      "description": "Kerala’s twin Catholic priests face another FIR",
-      "link": "https://indianexpress.com/article/india/kerala-twin-catholic-priests-now-face-another-fir-sexual-abuse-kanjirappally-11011391/",
-      "published": "2026-12-18T09:39+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Bengal mine blast deaths rise to 42; rescue work runs into more challenges",
-      "description": "High-level committee formed to investigate mine blast",
-      "link": "https://indianexpress.com/article/india/bengal-mine-blast-deaths-rise-rescue-challenges-equipment-11011103/",
-      "published": "2026-12-18T09:10+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Mekedatu survey, project in Amrabad reserve among proposals recommended by wildlife panel",
-      "description": "Mekedatu",
-      "link": "https://indianexpress.com/article/india/nbwl-mekedatu-survey-tadoba-tiger-corridor-amrabd-dindi-reservoir-11011393/",
-      "published": "2026-12-18T09:09+00:00"
-    },
-    {
-      "category": "India",
-      "source": "The Indian Express",
-      "title": "Ahead of UP polls, CM Kamal Yojana for women gets Rs 60,325 crore push",
-      "description": "Uttar Pradesh Chief Minister Yogi Adityanath.",
-      "link": "https://indianexpress.com/article/india/uttar-pradesh-second-supplementary-budget-2026-27-yogi-adityanath-11011327/",
-      "published": "2026-12-18T09:09+00:00"
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T08:12+00:00"
     },
     {
       "category": "Business",
-      "source": "The Indian Express",
-      "title": "Air India operates first international flight using indigenous sustainable fuel",
-      "description": "Air India (2).jpg",
-      "link": "https://indianexpress.com/article/business/aviation/air-india-launches-first-international-flight-indigenous-saf-iocl-panipat-2026-11011292/",
-      "published": "2026-12-18T08:22+00:00"
+      "source": "BBC News",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T07:48+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T07:06+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "India mine blast toll rises to 42 as search for missing workers continues",
+      "description": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
+      "link": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T06:13+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
+      "description": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T06:03+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "description": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T02:13+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+      "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T00:42+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T00:02+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "description": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T00:01+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T23:22+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+      "link": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T22:41+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "BBC Inside Science",
+      "description": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T21:00+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T20:47+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Christmas joy for Poundland workers after jobs are saved",
+      "description": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
+      "link": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T18:35+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "description": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T17:26+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T16:38+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "description": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+      "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T16:30+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T15:34+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Two Indian sailors missing after fire breaks out on tanker off Djibouti's coast",
+      "description": "Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti.",
+      "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T14:42+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "description": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T14:04+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "description": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T14:03+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "description": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T13:43+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "England's esports team crowned champions of Europe",
+      "description": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+      "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T13:05+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "description": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T12:02+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Why it matters that 2026 will become UK's warmest year on record",
+      "description": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
+      "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T11:41+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "description": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T10:07+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
+      "description": "The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T08:47+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+      "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T07:52+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "2026 will be UK's hottest year on record",
+      "description": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+      "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T07:12+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "description": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T06:22+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "description": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T03:28+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
+      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T01:51+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "description": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T01:42+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "description": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T01:19+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "2026 expected to be UK's warmest year on record, Met Office says",
+      "description": "This year is expected to beat the record average annual temperature for the second year in a row.",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:51+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:18+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "description": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:01+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
+      "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:27+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "description": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:15+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Charting a comeback for one of Scotland's rarest birds",
+      "description": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+      "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:45+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Galaxy discovery casts light on how stars form",
+      "description": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+      "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:10+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Baker becomes IPL's most expensive England player",
+      "description": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T09:14+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T09:11+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "description": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T06:21+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+      "description": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
+      "link": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T00:42+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Tech Life",
+      "description": "A music streaming platform is banning fully AI-generated content.",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T21:00+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Europe votes to develop independent astronaut programme",
+      "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T16:49+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+      "description": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+      "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T14:10+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Watch: Massive search operation after mine explosion in West Bengal",
+      "description": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+      "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T11:15+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "description": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+      "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T10:00+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "How India became the world's 'protest capital'",
+      "description": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+      "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T00:31+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "description": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T00:03+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "New environment minister appointed to tackle climate change challenge",
+      "description": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+      "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T19:30+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+      "description": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+      "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T01:09+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "Should India's bank customers be worried about their money?",
+      "description": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T23:34+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "description": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T00:33+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "description": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T00:03+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Tech Now",
+      "description": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T01:00+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "The 72-metre scroll that tells the story of an entire Indian epic",
+      "description": "A 72m Mahabharata scroll, with 68 miniature paintings, offers a rare glimpse into India's storytelling traditions of the 18th century.",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T00:27+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "description": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+      "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T06:02+00:00"
     }
   ],
-  "feeds_with_errors": []
+  "feeds_with_errors": [
+    "The Indian Express (India): HTTP Error 403: Forbidden",
+    "The Indian Express (Technology): HTTP Error 403: Forbidden",
+    "The Indian Express (Science): HTTP Error 403: Forbidden",
+    "The Indian Express (Business): HTTP Error 403: Forbidden"
+  ]
 }
