@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-20T23:39:41+00:00",
+  "updated_at": "2026-12-21T05:51:04+00:00",
   "items": [
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Hundreds given free meals at Christmas event",
+      "description": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
+      "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T05:49+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T04:56+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T03:20+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T02:48+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T02:10+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "description": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T02:09+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:43+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:28+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "We're optimistic about the new Spanish government",
+      "description": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:27+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:12+00:00"
+    },
     {
       "category": "World",
       "source": "BBC News",
@@ -10,20 +90,28 @@
       "published": "2026-12-20T22:19+00:00"
     },
     {
-      "category": "Science",
+      "category": "World",
+      "source": "BBC News",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T21:06+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T20:05+00:00"
+    },
+    {
+      "category": "World",
       "source": "BBC News",
       "title": "Storm to cause 'problems with Christmas travel' in the US",
       "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
       "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T18:20+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T17:57+00:00"
     },
     {
       "category": "World",
@@ -44,37 +132,13 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T15:29+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T13:11+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
       "title": "Jordan executes three men over deadly church shooting",
       "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
       "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T11:32+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T11:14+00:00"
-    },
-    {
-      "category": "World",
+      "category": "Business",
       "source": "BBC News",
       "title": "Iran bans sale of GTA 6 over violence and nudity",
       "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
@@ -112,30 +176,6 @@
       "description": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
       "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T06:47+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T05:26+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T02:00+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T01:15+00:00"
     },
     {
       "category": "World",
@@ -186,22 +226,6 @@
       "published": "2026-12-19T19:17+00:00"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T19:12+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T17:22+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
@@ -228,26 +252,10 @@
     {
       "category": "Business",
       "source": "BBC News",
-      "title": "Flat owners complain about 'unfair' service charges",
-      "description": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
-      "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T07:12+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
       "title": "What's your total Christmas present spend?",
       "description": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
       "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T06:39+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-      "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T01:58+00:00"
     },
     {
       "category": "World",
@@ -626,14 +634,6 @@
       "published": "2026-12-17T00:01+00:00"
     },
     {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "description": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T21:15+00:00"
-    },
-    {
       "category": "Science",
       "source": "BBC News",
       "title": "Charting a comeback for one of Scotland's rarest birds",
@@ -652,30 +652,6 @@
     {
       "category": "India",
       "source": "BBC News: India",
-      "title": "Baker becomes IPL's most expensive England player",
-      "description": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T09:14+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T09:11+00:00"
-    },
-    {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "description": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T06:21+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
       "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
       "description": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
       "link": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
@@ -686,7 +662,7 @@
       "source": "BBC News",
       "title": "Tech Life",
       "description": "A music streaming platform is banning fully AI-generated content.",
-      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_news_internet?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T21:00+00:00"
     },
     {
@@ -800,6 +776,30 @@
       "description": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
       "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11T06:02+00:00"
+    },
+    {
+      "category": "India",
+      "source": "BBC News: India",
+      "title": "India-Bangladesh water treaty expires with no deal in sight",
+      "description": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T00:42+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "Why packaging is becoming collectable",
+      "description": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T00:02+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "BBC Inside Science",
+      "description": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T21:00+00:00"
     }
   ],
   "feeds_with_errors": [
