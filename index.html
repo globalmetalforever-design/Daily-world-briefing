@@ -1,19 +1,373 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827"><title>Daily World Briefing</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142033">
+<meta name="description" content="A personalised daily newspaper built around the topics you choose.">
+<title>Daily World Briefing</title>
 <style>
-:root{--bg:#f3f5f8;--card:#fff;--ink:#172033;--muted:#647084;--line:#e5e9ef;--accent:#2457d6;--nav:#101827}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.top{background:var(--nav);color:white;padding:24px 18px 18px}.wrap{max-width:850px;margin:auto}.brand{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#b8c5df;font-weight:700}.top h1{font-size:clamp(27px,6vw,38px);line-height:1.12;margin:8px 0}.top p{margin:8px 0 0;color:#d2d9e6}.status{font-size:12px;color:#b8c5df;margin-top:12px}.tabs{display:flex;gap:8px;overflow-x:auto;padding:15px 2px;scrollbar-width:none}.tabs button{white-space:nowrap;border:1px solid var(--line);background:white;color:var(--ink);padding:9px 14px;border-radius:24px;font:inherit;font-size:14px;cursor:pointer}.tabs button.active{background:var(--accent);border-color:var(--accent);color:white}.content{padding:0 16px 36px}.section-title{font-size:18px;margin:4px 0 12px}.story-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.story{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:17px;margin:0;box-shadow:0 3px 14px #14213b0b;display:flex;flex-direction:column;min-height:205px}.story h3{font-size:17px;line-height:1.35;margin:10px 0}.story p{font-size:14px;color:#49556a;margin:7px 0 14px}.story a{margin-top:auto;padding-top:8px}.story .meta{gap:6px 9px}.story .tag{background:#edf2ff;padding:2px 7px;border-radius:6px}.story-grid .empty,.story-grid .error{grid-column:1/-1}@media(max-width:620px){.story-grid{grid-template-columns:1fr;gap:11px}.story{min-height:0;padding:15px}.story h3{font-size:16px}}.meta{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}.tag{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.04em}.story h3{font-size:17px;line-height:1.35;margin:7px 0}.story p{font-size:14px;color:#49556a;margin:7px 0 10px}.story a{color:var(--accent);font-size:14px;font-weight:700;text-decoration:none}.story a:focus,.story a:hover{text-decoration:underline}.foot{font-size:12px;color:var(--muted);padding:0 2px 24px}.empty,.error{background:#fff;border:1px solid var(--line);padding:18px;border-radius:12px;color:var(--muted)}.error{color:#9b2c2c}.refresh{border:0;background:transparent;color:#d2d9e6;text-decoration:underline;cursor:pointer;font:inherit;font-size:12px;padding:0}
-</style></head>
-<body><header class="top"><div class="wrap"><div class="brand">Your concise news desk</div><h1>Daily World Briefing</h1><p>Key headlines from around the world, in one place.</p><div class="status" id="status">Loading latest headlines…</div></div></header>
-<main class="wrap content"><nav class="tabs" aria-label="News categories" id="tabs"></nav><h2 class="section-title" id="heading">Latest stories</h2><div id="stories" class="story-grid" aria-live="polite"><div class="empty">Fetching the latest available briefing…</div></div><p class="foot">Headlines and short descriptions are supplied by publishers’ RSS feeds. Read the linked report for full context. Updates run automatically when GitHub Actions is enabled; feed delays or outages may affect freshness.</p></main>
+:root{--paper:#f5f3ee;--surface:#fff;--ink:#172235;--muted:#657084;--line:#e4e0d8;--accent:#2457d6;--navy:#142033;--soft:#edf1fa;--gold:#c18a32}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button{font:inherit}
+.masthead{background:var(--navy);color:#fff;padding:22px 18px 18px}
+.wrap{width:min(1100px,100% - 32px);margin-inline:auto}
+.masthead-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#bdc9dd;font-weight:800}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,6vw,48px);line-height:1.05;margin:7px 0}
+.tagline{color:#d7deea;margin:6px 0 0;font-size:14px}
+.edition-meta{font-size:12px;color:#bdc9dd;margin-top:12px}
+.outline-btn{border:1px solid #72809a;background:transparent;color:#fff;border-radius:999px;padding:9px 13px;font-size:13px;cursor:pointer;white-space:nowrap}
+.outline-btn:hover{background:#263650}
+main{padding-bottom:38px}
+.topic-nav{display:flex;gap:8px;overflow-x:auto;padding:14px 0 12px;scrollbar-width:thin}
+.topic-nav button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 13px;white-space:nowrap;color:var(--ink);font-size:13px;cursor:pointer}
+.topic-nav button.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.page-intro{display:flex;align-items:end;justify-content:space-between;gap:16px;border-bottom:2px solid var(--ink);padding:10px 0 12px;margin-bottom:16px}
+.page-intro h2{font:700 clamp(23px,4vw,32px)/1.1 Georgia,serif;margin:0}
+.page-intro p{font-size:12px;color:var(--muted);margin:5px 0 0}
+.story-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.story{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;min-height:190px}
+.story .meta{font-size:11px;color:var(--muted);display:flex;gap:6px 10px;flex-wrap:wrap}
+.tag{color:var(--accent);font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.story h3{font:700 20px/1.25 Georgia,serif;margin:10px 0 7px}
+.story p{font-size:14px;color:#4e596b;margin:0 0 14px}
+.story a{margin-top:auto;color:var(--accent);font-size:13px;font-weight:750;text-decoration:none}
+.story a:hover{text-decoration:underline}
+.empty,.error{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--muted);grid-column:1/-1}
+.error{color:#9b2c2c}
+.foot{font-size:12px;color:var(--muted);padding:20px 0}
+.hidden{display:none!important}
+
+/* First-visit topic selection */
+.setup-shell{min-height:100vh;background:linear-gradient(180deg,var(--navy) 0 230px,var(--paper) 230px)}
+.setup-top{color:white;padding:30px 0 38px}
+.setup-top .kicker{color:#bdc9dd}
+.setup-top h1{max-width:700px}
+.setup-top p{max-width:650px;color:#d7deea;margin:10px 0 0}
+.setup-panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,30px);margin-top:-8px;box-shadow:0 14px 40px #11182712}
+.setup-panel h2{font:700 25px/1.2 Georgia,serif;margin:0 0 5px}
+.helper{font-size:13px;color:var(--muted);margin:0 0 18px}
+.mandatory{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid #c9d5f4;background:#f3f6ff;border-radius:12px;margin-bottom:20px}
+.mandatory strong{display:block}
+.mandatory small{display:block;color:var(--muted);font-size:12px}
+.locked{font-size:11px;font-weight:800;color:#234eae;background:#e1eaff;padding:5px 9px;border-radius:999px;white-space:nowrap}
+.topic-heading{font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--muted);margin:20px 0 10px}
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.topic-option{position:relative}
+.topic-option input{position:absolute;opacity:0;pointer-events:none}
+.topic-option label{display:flex;align-items:center;gap:10px;min-height:54px;padding:11px;border:1px solid var(--line);border-radius:11px;background:#fff;cursor:pointer;font-size:14px;font-weight:650}
+.topic-option label .emoji{font-size:19px}
+.topic-option input:checked+label{border-color:var(--accent);background:var(--soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.topic-option input:focus-visible+label{outline:3px solid #8daaf5;outline-offset:2px}
+.setup-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:24px;flex-wrap:wrap}
+.primary-btn{border:0;border-radius:999px;background:var(--accent);color:#fff;padding:12px 22px;font-weight:750;cursor:pointer}
+.primary-btn:hover{background:#1946b5}
+.selection-count{font-size:12px;color:var(--muted)}
+.setup-note{font-size:12px;color:var(--muted);margin:16px 0 0}
+.setup-field{margin:16px 0}.setup-field label{display:block;font-size:13px;font-weight:750;margin-bottom:7px}.setup-field select{width:100%;max-width:460px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit}.country-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.privacy-note{font-size:12px;color:var(--muted);margin:7px 0 0}.language-note{font-size:12px;color:var(--muted);margin-top:8px}.language-toggle{border:0;background:transparent;color:var(--accent);font-size:12px;font-weight:750;padding:7px 0;cursor:pointer;text-align:left}
+@media(max-width:700px){.country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.masthead-inner{align-items:flex-start}.outline-btn{padding:8px 10px}.story-grid{grid-template-columns:1fr}.story{min-height:0;padding:16px}.story h3{font-size:19px}.page-intro{align-items:flex-start;flex-direction:column;gap:4px}}
+@media(max-width:390px){.country-grid{grid-template-columns:1fr}.topic-grid{grid-template-columns:1fr}.wrap{width:min(100% - 24px,1100px)}.setup-top{padding-top:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section id="setup" class="setup-shell" aria-labelledby="setup-title">
+  <div class="wrap">
+    <header class="setup-top">
+      <div class="kicker">A newspaper shaped around your interests</div>
+      <h1 id="setup-title">Your world. Your topics. Your DWB.</h1>
+      <p>Choose the subjects you want in your Daily World Briefing. World News is always included; everything else is your choice. You can change your selections whenever you like.</p>
+    </header>
+    <div class="setup-panel">
+      <h2>Build your newspaper</h2>
+      <p class="helper">World News and your local country are included automatically. Add other countries and as many subjects as you like.</p>
+      <div class="mandatory" aria-label="World News is mandatory">
+        <div><strong>🌍 World News</strong><small>Major international developments and global affairs</small></div>
+        <span class="locked">ALWAYS INCLUDED</span>
+      </div>
+      <div class="setup-field">
+        <label for="localCountry">Local &amp; National News</label>
+        <select id="localCountry"><option value="">Detecting your country…</option></select>
+        <p class="privacy-note">We use approximate IP-based country detection, not GPS. The lookup provider receives your IP address. You can change the country manually.</p>
+      </div>
+      <div class="topic-heading">Add other countries (optional)</div>
+      <div id="countryChoices" class="country-grid"></div>
+      <div class="setup-field">
+        <label for="displayLanguage">Reading language</label>
+        <select id="displayLanguage">
+          <option value="en">English</option><option value="hi">हिन्दी (Hindi)</option><option value="ta">தமிழ் (Tamil)</option><option value="bn">বাংলা (Bengali)</option><option value="te">తెలుగు (Telugu)</option><option value="kn">ಕನ್ನಡ (Kannada)</option><option value="ml">മലയാളം (Malayalam)</option><option value="mr">मराठी (Marathi)</option><option value="fr">Français (French)</option><option value="es">Español (Spanish)</option><option value="de">Deutsch (German)</option><option value="ja">日本語 (Japanese)</option><option value="zh">中文 (Chinese)</option>
+        </select>
+        <p class="language-note">When a translated version is available, it will be labelled as machine-translated. The original-language story and publisher link remain available. Translation requires the news pipeline to supply a translation; this preference alone does not translate articles.</p>
+      </div>
+      <div class="topic-heading">Choose your additional topics</div>
+      <div id="topicChoices" class="topic-grid"></div>
+      <div class="setup-actions">
+        <span id="selectionCount" class="selection-count" aria-live="polite">0 additional selections</span>
+        <button id="saveTopics" class="primary-btn" type="button">Create my newspaper →</button>
+      </div>
+      <p class="setup-note">Your choices are saved in this browser. No account is required. If you use another device or clear browser data, you may need to choose again.</p>
+    </div>
+  </div>
+</section>
+
+<div id="newspaper" class="hidden">
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <div>
+        <div class="kicker">Your personalised news desk</div>
+        <h1>Daily World Briefing</h1>
+        <p class="tagline">The stories that matter, organised around what matters to you.</p>
+        <div class="edition-meta" id="status">Loading the latest available edition…</div>
+        <div class="edition-meta" id="readerPrefs"></div>
+      </div>
+      <button id="editTopics" class="outline-btn" type="button">Edit edition</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <nav class="topic-nav" aria-label="Your newspaper sections" id="tabs"></nav>
+    <section aria-labelledby="heading">
+      <div class="page-intro">
+        <div><h2 id="heading">World News</h2><p id="sectionDescription">Your essential global briefing</p></div>
+      </div>
+      <div id="stories" class="story-grid" aria-live="polite"><div class="empty">Fetching the latest available briefing…</div></div>
+    </section>
+    <p class="foot">News headlines and short descriptions are supplied by publishers’ feeds. Read the linked report for full context. Some selected topics may not yet have a live news feed; those sections will be clearly identified rather than filled with invented stories.</p>
+  </main>
+</div>
+
 <script>
-const categories=['All','World','India','Technology','Science','Business'];let active='All',items=[];
-const tabs=document.getElementById('tabs'),container=document.getElementById('stories'),statusEl=document.getElementById('status'),heading=document.getElementById('heading');
-function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function renderTabs(){tabs.innerHTML=categories.map(c=>`<button type="button" class="${active===c?'active':''}" aria-pressed="${active===c}" data-cat="${c}">${c}</button>`).join('');tabs.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.cat;renderTabs();renderStories()}));}
-function renderStories(){const shown=active==='All'?items:items.filter(x=>x.category===active);heading.textContent=active==='All'?'Latest stories':`${active} briefing`;if(!shown.length){container.innerHTML='<div class="empty">No stories in this category in the latest update. Try another category.</div>';return;}container.innerHTML=shown.map(x=>`<article class="story"><div class="meta"><span class="tag">${esc(x.category)}</span><span>${esc(x.source||'News source')}</span><span>${esc(x.published||'')}</span></div><h3>${esc(x.title||'Untitled story')}</h3>${x.description?`<p>${esc(x.description)}</p>`:''}<a href="${esc(x.link||'#')}" target="_blank" rel="noopener noreferrer">Read original report ↗</a></article>`).join('');}
-async function load(){try{const r=await fetch('./data/news.json?cache='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(`News file unavailable (${r.status})`);const data=await r.json();items=Array.isArray(data.items)?data.items:[];const updated=data.updated_at?new Date(data.updated_at):null;statusEl.textContent=`Last feed update: ${updated&&!isNaN(updated)?updated.toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'}):'not reported'} · ${items.length} stories`;renderStories();}catch(e){container.innerHTML=`<div class="error">Could not load the news file. Check that the repository’s news update workflow has run and that <code>data/news.json</code> is published. (${esc(e.message)})</div>`;statusEl.textContent='Briefing data not available';}}
-renderTabs();load();
-</script></body></html>
+'use strict';
+const PREF_KEY = 'dwb.readerPreferences.v2';
+const COUNTRIES = [
+  {code:'US',name:'United States',flag:'🇺🇸'},{code:'GB',name:'United Kingdom',flag:'🇬🇧'},{code:'CA',name:'Canada',flag:'🇨🇦'},
+  {code:'AU',name:'Australia',flag:'🇦🇺'},{code:'JP',name:'Japan',flag:'🇯🇵'},{code:'CN',name:'China',flag:'🇨🇳'},
+  {code:'DE',name:'Germany',flag:'🇩🇪'},{code:'FR',name:'France',flag:'🇫🇷'},{code:'SG',name:'Singapore',flag:'🇸🇬'},
+  {code:'AE',name:'United Arab Emirates',flag:'🇦🇪'},{code:'KR',name:'South Korea',flag:'🇰🇷'},{code:'BR',name:'Brazil',flag:'🇧🇷'},
+  {code:'IN',name:'India',flag:'🇮🇳'},{code:'ZA',name:'South Africa',flag:'🇿🇦'},{code:'MX',name:'Mexico',flag:'🇲🇽'}
+];
+const TOPICS = [
+  {id:'Business',label:'Business & Economy',emoji:'💹',description:'Markets, companies and world economy'},
+  {id:'Business',label:'Business & Economy',emoji:'💹',description:'Markets, companies and world economy'},
+  {id:'Technology',label:'Technology & AI',emoji:'🤖',description:'Artificial intelligence and innovation'},
+  {id:'Science',label:'Science',emoji:'🔬',description:'Research, space and discoveries'},
+  {id:'Environment',label:'Environment',emoji:'🌱',description:'Climate, nature and sustainability'},
+  {id:'Sports',label:'Sports',emoji:'🏟️',description:'Sports news and major competitions'},
+  {id:'Music',label:'Music',emoji:'🎸',description:'Metal, concerts, albums and artists'},
+  {id:'Health',label:'Health',emoji:'🩺',description:'Health research and public health'},
+  {id:'Travel',label:'Travel',emoji:'✈️',description:'Destinations, transport and travel news'},
+  {id:'Education',label:'Education',emoji:'📚',description:'Learning, universities and education policy'},
+  {id:'Entertainment',label:'Entertainment',emoji:'🎬',description:'Film, television and culture'}
+];
+const CATEGORY_ALIASES = {'Business & Economy':'Business','Technology & AI':'Technology'};
+let selected = [];
+let selectedCountries = [];
+let localCountry = '';
+let localCountryName = '';
+let displayLanguage = 'en';
+let active = 'World';
+let items = [];
+const setup = document.getElementById('setup');
+const newspaper = document.getElementById('newspaper');
+const topicChoices = document.getElementById('topicChoices');
+const countryChoices = document.getElementById('countryChoices');
+const localCountrySelect = document.getElementById('localCountry');
+const languageSelect = document.getElementById('displayLanguage');
+const selectionCount = document.getElementById('selectionCount');
+const tabs = document.getElementById('tabs');
+const container = document.getElementById('stories');
+const statusEl = document.getElementById('status');
+const heading = document.getElementById('heading');
+const sectionDescription = document.getElementById('sectionDescription');
+
+function esc(value='') {
+  return String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function readPreferences() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(PREF_KEY));
+    if (!saved || !Array.isArray(saved.topics)) return null;
+    selectedCountries = Array.isArray(saved.countries) ? [...new Set(saved.countries.filter(code => COUNTRIES.some(c => c.code === code)))] : [];
+    localCountry = typeof saved.localCountry === 'string' ? saved.localCountry : '';
+    localCountryName = typeof saved.localCountryName === 'string' ? saved.localCountryName : '';
+    displayLanguage = typeof saved.language === 'string' ? saved.language : 'en';
+    return [...new Set(saved.topics.filter(id => TOPICS.some(t => t.id === id)))];
+  } catch (_) { return null; }
+}
+async function detectCountry() {
+  try {
+    const response = await fetch('https://ipwho.is/', {cache:'no-store'});
+    if (!response.ok) throw new Error('Country lookup failed');
+    const data = await response.json();
+    if (data.success && data.country_code) return {code:data.country_code.toUpperCase(), name:data.country || data.country_code};
+  } catch (_) { /* Manual country selection remains available. */ }
+  return null;
+}
+function renderCountryControls() {
+  const extra = localCountry && !COUNTRIES.some(c => c.code === localCountry) ? `<option value="${localCountry}">🌐 ${esc(localCountryName || localCountry)}</option>` : '';
+  const options = COUNTRIES.map(c => `<option value="${c.code}">${c.flag} ${esc(c.name)}</option>`).join('');
+  localCountrySelect.innerHTML = `<option value="">Choose your local country</option>${extra}${options}`;
+  localCountrySelect.value = localCountry;
+  countryChoices.innerHTML = COUNTRIES.filter(c => c.code !== localCountry).map(c => `
+    <div class="topic-option"><input type="checkbox" id="country-${c.code}" value="${c.code}" ${selectedCountries.includes(c.code) ? 'checked' : ''}>
+    <label for="country-${c.code}"><span class="emoji" aria-hidden="true">${c.flag}</span><span>${esc(c.name)}</span></label></div>`).join('');
+  countryChoices.querySelectorAll('input').forEach(input => input.addEventListener('change', updateCount));
+}
+function updateCount() {
+  const count = topicChoices.querySelectorAll('input:checked').length;
+  const countries = countryChoices.querySelectorAll('input:checked').length;
+  selectionCount.textContent = `${count} topics and ${countries} additional countr${countries === 1 ? 'y' : 'ies'} selected`;
+}
+function renderChoices(initial = []) {
+  topicChoices.innerHTML = TOPICS.map(topic => `
+    <div class="topic-option">
+      <input type="checkbox" id="topic-${topic.id}" value="${topic.id}" ${initial.includes(topic.id) ? 'checked' : ''}>
+      <label for="topic-${topic.id}"><span class="emoji" aria-hidden="true">${topic.emoji}</span><span>${esc(topic.label)}</span></label>
+    </div>`).join('');
+  topicChoices.querySelectorAll('input').forEach(input => input.addEventListener('change', updateCount));
+  renderCountryControls();
+  languageSelect.value = displayLanguage;
+  updateCount();
+}
+function showSetup() {
+  newspaper.classList.add('hidden');
+  setup.classList.remove('hidden');
+  renderChoices(selected);
+  window.scrollTo(0, 0);
+}
+function savePreferences() {
+  selected = [...topicChoices.querySelectorAll('input:checked')].map(input => input.value);
+  selectedCountries = [...countryChoices.querySelectorAll('input:checked')].map(input => input.value);
+  localCountry = localCountrySelect.value;
+  localCountryName = localCountrySelect.selectedOptions[0]?.textContent.replace(/^\S+\s*/, '') || localCountryName;
+  displayLanguage = languageSelect.value;
+  try { localStorage.setItem(PREF_KEY, JSON.stringify({version:2,topics:selected,countries:selectedCountries,localCountry,localCountryName,language:displayLanguage,savedAt:new Date().toISOString()})); }
+  catch (_) { /* The edition remains usable if browser storage is disabled. */ }
+  active = 'World';
+  showNewspaper();
+}
+function showNewspaper() {
+  setup.classList.add('hidden');
+  newspaper.classList.remove('hidden');
+  renderTabs();
+  languageSelect.value = displayLanguage;
+  const prefs = document.getElementById('readerPrefs');
+  if (prefs) prefs.textContent = `Local: ${localCountry ? countryName(localCountry) : 'not set'} · Language: ${languageSelect.options[languageSelect.selectedIndex]?.text || displayLanguage}`;
+  renderStories();
+  window.scrollTo(0, 0);
+}
+function chosenSections() {
+  const local = localCountry ? `Local:${localCountry}` : 'Local';
+  return ['World', local, ...selectedCountries.map(code => `Country:${code}`), ...selected];
+}
+function countryName(code) { return COUNTRIES.find(c => c.code === code)?.name || (code === localCountry ? localCountryName : '') || code; }
+function sectionLabel(id) {
+  if (id === 'World') return '🌍 World News';
+  if (id.startsWith('Local:')) return `📍 Local & National · ${countryName(id.split(':')[1])}`;
+  if (id === 'Local') return '📍 Local & National';
+  if (id.startsWith('Country:')) { const code=id.split(':')[1]; const c=COUNTRIES.find(x=>x.code===code); return `${c?.flag || '🌐'} ${countryName(code)}`; }
+  const topic=TOPICS.find(t=>t.id===id); return `${topic ? topic.emoji + ' ' : ''}${topic ? topic.label : id}`;
+}
+function renderTabs() {
+  const sections = chosenSections();
+  tabs.innerHTML = sections.map(id => {
+    const label = sectionLabel(id);
+    return `<button type="button" class="${active === id ? 'active' : ''}" aria-pressed="${active === id}" data-section="${esc(id)}">${esc(label)}</button>`;
+  }).join('');
+  tabs.querySelectorAll('button').forEach(button => button.addEventListener('click', () => {
+    active = button.dataset.section;
+    renderTabs();
+    renderStories();
+  }));
+}
+function renderStories() {
+  const topic = TOPICS.find(t => t.id === active);
+  let description = '';
+  let shown = [];
+  if (active === 'World') {
+    description = 'Major international developments and global affairs';
+    shown = items.filter(item => String(item.category || '').toLowerCase() === 'world');
+  } else if (active === 'Local' || active.startsWith('Local:')) {
+    const code = active.split(':')[1] || localCountry;
+    description = code ? `National and regional reporting for ${countryName(code)}` : 'Choose a country in Edit edition to set your local desk';
+    shown = items.filter(item => String(item.country_code || '').toUpperCase() === code || String(item.country || '').toLowerCase() === countryName(code).toLowerCase() || (code === 'IN' && String(item.category || '').toLowerCase() === 'india'));
+  } else if (active.startsWith('Country:')) {
+    const code = active.split(':')[1];
+    description = `Additional country coverage: ${countryName(code)}`;
+    shown = items.filter(item => String(item.country_code || '').toUpperCase() === code || String(item.country || '').toLowerCase() === countryName(code).toLowerCase());
+  } else {
+    description = topic?.description || '';
+    const category = CATEGORY_ALIASES[active] || active;
+    shown = items.filter(item => String(item.category || '').toLowerCase() === category.toLowerCase());
+  }
+  heading.textContent = active === 'World' ? 'World News' : sectionLabel(active).replace(/^\S+\s/, '');
+  sectionDescription.textContent = description;
+  if (!shown.length) {
+    const message = active === 'World'
+      ? 'No World News stories are available in the current feed update. Please check again after the news collector runs.'
+      : `This desk is selected, but its country/topic news feed is not connected to the collector yet. Your preference is saved; stories will appear when sources are integrated.`;
+    container.innerHTML = `<div class="empty">${message}</div>`;
+    return;
+  }
+  container.innerHTML = shown.map(item => {
+    const translation = item.translations && item.translations[displayLanguage];
+    const translated = displayLanguage !== 'en' && translation && (translation.title || translation.description);
+    const title = translated ? (translation.title || item.title) : item.title;
+    const descriptionText = translated ? (translation.description || item.description) : item.description;
+    const languageLabel = translated ? `Machine-translated · ${displayLanguage.toUpperCase()}` : (displayLanguage !== 'en' ? `Original language · translation unavailable` : 'Original language');
+    return `<article class="story">
+      <div class="meta"><span class="tag">${esc(item.category || active)}</span><span>${esc(item.source || 'News source')}</span><span>${esc(item.published || '')}</span></div>
+      <h3>${esc(title || 'Untitled story')}</h3>
+      ${descriptionText ? `<p>${esc(descriptionText)}</p>` : ''}
+      <div class="meta">${esc(languageLabel)}</div>
+      ${translated ? `<button class="language-toggle" type="button" data-original-title="${esc(item.title || '')}" data-original-description="${esc(item.description || '')}" data-translated-title="${esc(translation.title || item.title || '')}" data-translated-description="${esc(translation.description || item.description || '')}" aria-pressed="false">View original language</button>` : ''}
+      <a href="${esc(item.link || '#')}" target="_blank" rel="noopener noreferrer">Read original report ↗</a>
+    </article>`;
+  }).join('');
+  container.querySelectorAll('.language-toggle').forEach(button => button.addEventListener('click', () => {
+    const showingOriginal = button.getAttribute('aria-pressed') !== 'true';
+    const article = button.closest('.story');
+    article.querySelector('h3').textContent = showingOriginal ? button.dataset.originalTitle : button.dataset.translatedTitle;
+    const paragraph = article.querySelector('p');
+    if (paragraph) paragraph.textContent = showingOriginal ? button.dataset.originalDescription : button.dataset.translatedDescription;
+    button.setAttribute('aria-pressed', String(showingOriginal));
+    button.textContent = showingOriginal ? 'View translation' : 'View original language';
+  }));
+}
+async function loadNews() {
+  try {
+    const response = await fetch('./data/news.json?cache=' + Date.now(), {cache:'no-store'});
+    if (!response.ok) throw new Error(`News file unavailable (${response.status})`);
+    const data = await response.json();
+    items = Array.isArray(data.items) ? data.items : [];
+    const updated = data.updated_at ? new Date(data.updated_at) : null;
+    const dateText = updated && !Number.isNaN(updated.getTime())
+      ? updated.toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'}) : 'not reported';
+    statusEl.textContent = `Feed updated: ${dateText} · ${items.length} stories`;
+    renderStories();
+  } catch (error) {
+    container.innerHTML = `<div class="error">Could not load the news file. Check that the news update workflow has run and that <code>data/news.json</code> is published. (${esc(error.message)})</div>`;
+    statusEl.textContent = 'Briefing data not available';
+  }
+}
+
+localCountrySelect.addEventListener('change', () => { localCountry = localCountrySelect.value; localCountryName = localCountrySelect.selectedOptions[0]?.textContent.replace(/^\S+\s*/, '') || ''; renderCountryControls(); updateCount(); });
+document.getElementById('saveTopics').addEventListener('click', savePreferences);
+document.getElementById('editTopics').addEventListener('click', showSetup);
+const saved = readPreferences();
+if (saved === null) {
+  selected = [];
+  showSetup();
+  detectCountry().then(result => {
+    if (result && !localCountry) { localCountry = result.code; localCountryName = result.name; renderCountryControls(); updateCount(); }
+  });
+} else {
+  selected = saved;
+  showNewspaper();
+}
+loadNews();
+</script>
+</body>
+</html>

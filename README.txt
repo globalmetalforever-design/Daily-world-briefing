@@ -1,35 +1,95 @@
-DAILY WORLD BRIEFING — GITHUB PAGES WEB MODULE
+DAILY WORLD BRIEFING (DWB) — PERSONALISATION FRONTEND V2
+=======================================================
 
-What it does
-- A responsive website for World, India, Technology, Science and Business headlines.
-- Shows the publisher's short RSS description, publisher name, date/time (when supplied), and a link to the original story.
-- GitHub Actions collects RSS updates every four hours and updates data/news.json.
-- No APK, API key, backend server, Wi-Fi setup, or user account is needed for visitors. Visitors need internet access.
+This package is a revised version of the existing DWB GitHub Pages project.
+It preserves the existing RSS collector and GitHub Actions workflow and updates
+its reader setup to support country and language preferences.
 
-IMPORTANT ABOUT SUMMARIES AND RIGHTS
-This first build displays short descriptions supplied by RSS publishers; it does not generate AI summaries or reproduce full articles. RSS feeds can change, block requests, or have different terms. The collector records source names and links, but check each publisher's current RSS terms before making the site public or commercial. The app cannot promise every feed will always be available.
+WHAT IS INCLUDED
+----------------
+- index.html: responsive DWB reader and first-visit preference setup.
+- data/news.json: generated news-feed data file (currently empty placeholder).
+- scripts/fetch_news.py: existing RSS collector from the supplied project.
+- .github/workflows/update-news.yml: existing scheduled collector workflow.
 
-ONE-TIME PUBLISHING STEPS (GitHub website)
-1. Download and extract this ZIP on your PC.
-2. On GitHub, create a new public repository, for example: daily-world-briefing. Leave it empty (do not add README/license/gitignore).
-3. On the new repository page, use Add file > Upload files.
-4. Upload the CONTENTS of the extracted folder, including index.html, scripts, data, and the .github folder. If Windows does not show .github, enable hidden items in File Explorer. Make sure the folder structure is preserved; do not upload the whole parent folder as a nested directory.
-5. Commit the upload to the main branch.
-6. Open repository Settings > Pages. Under Build and deployment, select “Deploy from a branch”, branch “main”, folder “/(root)”, then Save.
-7. Open Actions tab. If GitHub asks to enable workflows, enable them. Select “Update briefing feed” and click “Run workflow” once to populate the first news file. Wait for it to finish.
-8. Open Settings > Actions > General. Under Workflow permissions, select “Read and write permissions” and save if the workflow cannot push the generated JSON file.
-9. Open the Pages URL shown in Settings > Pages. The site should load; after the workflow completes, stories should appear. You can also rerun the workflow manually from Actions.
+READER PERSONALISATION
+----------------------
+1. World News is always included.
+2. Local & National is initially detected using approximate IP-based country
+   lookup through ipwho.is. This is not GPS or precise location tracking.
+3. The reader can manually change the local country if detection is wrong.
+4. Readers can select additional countries from a limited list. The selected
+   countries and topics are saved in browser localStorage.
+5. Readers can select a display language: English, Hindi, Tamil, Bengali,
+   Telugu, Kannada, Malayalam, Marathi, French, Spanish, German, Japanese,
+   or Chinese.
+6. When a translation exists in the news JSON, the interface displays it with
+   a clear machine-translation label and provides a per-story original/translation
+   toggle. The original publisher link is retained.
+   If a translation is absent, the original text is shown and the interface
+   says that a translation is unavailable.
 
-Troubleshooting
-- Blank/no stories: open Actions > Update briefing feed and inspect the latest run. A feed may be temporarily unavailable. Try Run workflow again later.
-- Workflow cannot push: set Actions workflow permissions to Read and write as above.
-- GitHub Pages may take several minutes to publish after first setup.
-- Automatic schedule uses UTC and GitHub may delay scheduled runs. The schedule is every four hours, not an exact breaking-news guarantee.
+IMPORTANT IMPLEMENTATION LIMITATIONS
+------------------------------------
+This is a frontend and preference-selection update, not a completed global
+news or translation service.
 
-Project layout
-index.html                         Website
-scripts/fetch_news.py              RSS collection script (Python standard library only)
-data/news.json                     Data file populated by the workflow
-.github/workflows/update-news.yml  Scheduled workflow
+- The supplied collector currently has a small fixed set of RSS categories.
+  It does NOT yet collect news for every country in the country selector.
+- Country desks require country-specific source configuration and collector
+  changes. A selected country without configured sources will show an honest
+  empty-state message.
+- The language selector does NOT itself translate articles. The backend must
+  generate translations and add them to each news item under a `translations`
+  object keyed by language code (for example `hi`, `ta`, `bn`). The frontend
+  recognises that structure and labels translations as machine-translated.
+- The current news collector does not yet create translation objects.
+- IP-based country lookup sends the visitor's IP address to the third-party
+  ipwho.is service. If the service is unavailable, the reader can choose a
+  country manually. Review the provider's current terms, privacy policy,
+  availability and usage limits before public deployment.
+- Browser preferences are local to that browser/device. There is no account
+  or cross-device synchronisation.
+- The current workflow still runs every four hours; it has not been changed
+  to a single morning edition. Publication scheduling remains a later task.
 
-This is a standalone module. It can be integrated into the larger project later.
+NEWS ITEM FORMAT EXPECTED BY THE FRONTEND
+-----------------------------------------
+Existing fields remain supported: category, title, description, source,
+published, link.
+
+For country-specific stories, the collector can additionally provide:
+  country: "Japan"
+  country_code: "JP"
+
+For a translated story, it can additionally provide:
+  translations: {
+    "hi": {"title": "...", "description": "..."},
+    "ta": {"title": "...", "description": "..."}
+  }
+
+Only translations actually generated and checked by the backend should be
+included. Keep the original title, description and publisher URL unchanged.
+
+INSTALLATION
+------------
+1. Extract this ZIP file.
+2. Open the extracted `dwb_site` folder.
+3. Upload/replace the contents of your existing GitHub repository with the
+   contents of this folder. Keep the `.github` folder; it contains the action.
+4. Ensure GitHub Pages is enabled for the repository.
+5. Run the GitHub Actions workflow manually once and check `data/news.json`.
+6. Open the published Pages URL and test the setup on desktop and mobile.
+
+Do not publish API keys or private credentials in this repository.
+
+NEXT DEVELOPMENT STEPS
+----------------------
+1. Build country-specific source configuration and expand the collector.
+2. Add translation generation in the backend, with clear provenance labels.
+3. Connect the original/translated language switch to verified translation data.
+4. Add the full story reader, archive, editorial ranking and morning edition
+   publication process.
+
+This package is a working frontend prototype. It does not claim that all
+country feeds, live translations or all planned DWB sections are operational.
