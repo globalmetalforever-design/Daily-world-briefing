@@ -93,3 +93,37 @@ NEXT DEVELOPMENT STEPS
 
 This package is a working frontend prototype. It does not claim that all
 country feeds, live translations or all planned DWB sections are operational.
+
+
+INDIA NEWS SOURCE POLICY — UPDATE
+---------------------------------
+BBC is excluded from DWB. No BBC RSS feed or BBC source is configured in the
+collector. The exclusion applies across all desks, not only India.
+
+The India collector now includes feeds from:
+- The Hindu (national India feed)
+- The Indian Express (India feed)
+- Hindustan Times (India News feed)
+- Press Information Bureau (official government releases; shown as a
+  government source, not as independent journalism)
+
+World coverage currently uses The Hindu and The Indian Express feeds.
+Technology, Science and Business use The Indian Express section feeds.
+
+Publisher access and licensing notes:
+- The Times of India publishes RSS feeds, but its published RSS terms restrict
+  aggregation, modification, translation, redistribution and commercial use
+  without express consent. DWB must obtain written permission or a suitable
+  licence before integrating TOI feed content into its public newspaper.
+- Deccan Herald is a desired India desk source, but an official, usable RSS/API
+  feed and its reuse terms were not verified during this update. Add it only
+  after confirming an authorised feed or obtaining permission.
+- The Indian Express RSS terms state that feed consumption is for personal
+  and non-commercial use and its content is protected intellectual property.
+  Confirm that DWB's intended publication model is permitted before public
+  deployment; otherwise seek permission/licensing.
+
+The collector stores RSS headline/description metadata and original links; it
+does not grant DWB permission to republish publisher content. Review each
+publisher's current terms before deployment, especially if DWB becomes public,
+commercial, translated, or monetised.
