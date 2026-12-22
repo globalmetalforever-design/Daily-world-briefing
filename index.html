@@ -21,7 +21,7 @@ h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,6vw,48px);li
 .edition-meta{font-size:12px;color:#bdc9dd;margin-top:12px}
 .outline-btn{border:1px solid #72809a;background:transparent;color:#fff;border-radius:999px;padding:9px 13px;font-size:13px;cursor:pointer;white-space:nowrap}
 .outline-btn:hover{background:#263650}
-main{padding-bottom:38px}
+main{padding-bottom:76px}
 .topic-nav{display:flex;gap:8px;overflow-x:auto;padding:14px 0 12px;scrollbar-width:thin}
 .topic-nav button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 13px;white-space:nowrap;color:var(--ink);font-size:13px;cursor:pointer}
 .topic-nav button.active{background:var(--navy);border-color:var(--navy);color:#fff}
@@ -40,6 +40,10 @@ main{padding-bottom:38px}
 .error{color:#9b2c2c}
 .foot{font-size:12px;color:var(--muted);padding:20px 0}
 .hidden{display:none!important}
+.back-to-top{position:fixed;right:20px;bottom:18px;z-index:1000;width:48px;height:48px;border:0;border-radius:50%;background:var(--navy);color:#fff;box-shadow:0 4px 16px #14203345;font-size:25px;font-weight:800;line-height:1;cursor:pointer;display:grid;place-items:center}
+.back-to-top:hover{background:var(--accent)}
+.back-to-top:focus-visible{outline:3px solid #8daaf5;outline-offset:3px}
+@media(max-width:700px){.back-to-top{right:14px;bottom:14px;width:46px;height:46px}}
 
 /* First-visit topic selection */
 .setup-shell{min-height:100vh;background:linear-gradient(180deg,var(--navy) 0 230px,var(--paper) 230px)}
@@ -137,6 +141,7 @@ main{padding-bottom:38px}
     <p class="foot">News headlines and short descriptions are supplied by publishers’ feeds. Read the linked report for full context. Some selected topics may not yet have a live news feed; those sections will be clearly identified rather than filled with invented stories.</p>
   </main>
 </div>
+<button id="backToTop" class="back-to-top hidden" type="button" aria-label="Go to top" title="Go to top">↑</button>
 
 <script>
 'use strict';
@@ -233,6 +238,7 @@ function renderChoices(initial = []) {
 }
 function showSetup() {
   newspaper.classList.add('hidden');
+  document.getElementById('backToTop').classList.add('hidden');
   setup.classList.remove('hidden');
   renderChoices(selected);
   window.scrollTo(0, 0);
@@ -251,6 +257,7 @@ function savePreferences() {
 function showNewspaper() {
   setup.classList.add('hidden');
   newspaper.classList.remove('hidden');
+  document.getElementById('backToTop').classList.remove('hidden');
   renderTabs();
   languageSelect.value = displayLanguage;
   const prefs = document.getElementById('readerPrefs');
@@ -292,7 +299,16 @@ function renderStories() {
   } else if (active === 'Local' || active.startsWith('Local:')) {
     const code = active.split(':')[1] || localCountry;
     description = code ? `National and regional reporting for ${countryName(code)}` : 'Choose a country in Edit edition to set your local desk';
-    shown = items.filter(item => String(item.country_code || '').toUpperCase() === code || String(item.country || '').toLowerCase() === countryName(code).toLowerCase() || (code === 'IN' && String(item.category || '').toLowerCase() === 'india'));
+    shown = items.filter(item => String(item.country_code || '').toUpperCase() === code || String(item.country || '').toLowerCase() === countryName(code).toLowerCase() || (code === 'IN' && ['india','karnataka'].includes(String(item.category || '').toLowerCase())));
+    if (code === 'IN') {
+      // Put Karnataka state/city reporting ahead of the wider national feed.
+      shown.sort((a, b) => {
+        const aLocal = String(a.region || '').toLowerCase() === 'karnataka' || String(a.category || '').toLowerCase() === 'karnataka' ? 0 : 1;
+        const bLocal = String(b.region || '').toLowerCase() === 'karnataka' || String(b.category || '').toLowerCase() === 'karnataka' ? 0 : 1;
+        return aLocal - bLocal || String(b.published || '').localeCompare(String(a.published || ''));
+      });
+      description = 'Karnataka state and Bengaluru news first, followed by wider Indian national news';
+    }
   } else if (active.startsWith('Country:')) {
     const code = active.split(':')[1];
     description = `Additional country coverage: ${countryName(code)}`;
@@ -356,6 +372,7 @@ async function loadNews() {
 localCountrySelect.addEventListener('change', () => { localCountry = localCountrySelect.value; localCountryName = localCountrySelect.selectedOptions[0]?.textContent.replace(/^\S+\s*/, '') || ''; renderCountryControls(); updateCount(); });
 document.getElementById('saveTopics').addEventListener('click', savePreferences);
 document.getElementById('editTopics').addEventListener('click', showSetup);
+document.getElementById('backToTop').addEventListener('click', () => window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}));
 const saved = readPreferences();
 if (saved === null) {
   selected = [];

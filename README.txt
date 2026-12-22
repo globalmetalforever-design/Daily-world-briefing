@@ -53,6 +53,19 @@ news or translation service.
 - The current workflow still runs every four hours; it has not been changed
   to a single morning edition. Publication scheduling remains a later task.
 
+
+READER NAVIGATION AND INDIA LOCAL NEWS ORDER
+-------------------------------------------
+- A fixed Go to top arrow stays at the bottom-right of the browser window while
+  the newspaper is open. It is outside the story feed, so it does not become
+  the final item in the news list. It is hidden during first-time setup.
+- For the India Local & National desk, Karnataka state and Bengaluru stories
+  are displayed first, followed by the wider India national feed.
+- The collector has separate Karnataka feeds from The Hindu (Karnataka and
+  Bengaluru) and The Indian Express (Bengaluru). Stories are tagged as
+  Karnataka so the reader can prioritise them. The feeds still need live
+  collection testing in the deployment environment.
+
 NEWS ITEM FORMAT EXPECTED BY THE FRONTEND
 -----------------------------------------
 Existing fields remain supported: category, title, description, source,
@@ -101,6 +114,10 @@ BBC is excluded from DWB. No BBC RSS feed or BBC source is configured in the
 collector. The exclusion applies across all desks, not only India.
 
 The India collector now includes feeds from:
+- The Hindu (Karnataka state and Bengaluru feeds, shown first in the India
+  Local & National desk)
+- The Indian Express (Bengaluru feed, shown first in the India Local & National
+  desk)
 - The Hindu (national India feed)
 - The Indian Express (India feed)
 - Hindustan Times (India News feed)

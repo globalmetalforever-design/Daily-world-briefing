@@ -11,18 +11,24 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "news.json"
 FEEDS = [
+    # Karnataka state and city coverage is collected separately so it can lead
+    # the Local & National desk for readers whose local country is India.
+    ("Karnataka", "The Hindu (Karnataka)", "https://www.thehindu.com/news/national/karnataka/feeder/default.rss", "Karnataka"),
+    ("Karnataka", "The Hindu (Bengaluru)", "https://www.thehindu.com/news/cities/bangalore/feeder/default.rss", "Karnataka"),
+    ("Karnataka", "The Indian Express (Bengaluru)", "https://indianexpress.com/section/cities/bangalore/feed/", "Karnataka"),
+
     # India: Indian publishers and official public-information sources.
-    ("India", "The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
-    ("India", "The Indian Express", "https://indianexpress.com/section/india/feed/"),
-    ("India", "Hindustan Times", "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"),
-    ("India", "Press Information Bureau (Government of India)", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=17"),
+    ("India", "The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss", "India"),
+    ("India", "The Indian Express", "https://indianexpress.com/section/india/feed/", "India"),
+    ("India", "Hindustan Times", "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml", "India"),
+    ("India", "Press Information Bureau (Government of India)", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=17", "India"),
 
     # World and specialist desks from Indian publishers.
-    ("World", "The Hindu", "https://www.thehindu.com/news/international/feeder/default.rss"),
-    ("World", "The Indian Express", "https://indianexpress.com/section/world/feed/"),
-    ("Technology", "The Indian Express", "https://indianexpress.com/section/technology/feed/"),
-    ("Science", "The Indian Express", "https://indianexpress.com/section/technology/science/feed/"),
-    ("Business", "The Indian Express", "https://indianexpress.com/section/business/feed/"),
+    ("World", "The Hindu", "https://www.thehindu.com/news/international/feeder/default.rss", "World"),
+    ("World", "The Indian Express", "https://indianexpress.com/section/world/feed/", "World"),
+    ("Technology", "The Indian Express", "https://indianexpress.com/section/technology/feed/", "India"),
+    ("Science", "The Indian Express", "https://indianexpress.com/section/technology/science/feed/", "India"),
+    ("Business", "The Indian Express", "https://indianexpress.com/section/business/feed/", "India"),
 ]
 
 class TextOnly(HTMLParser):
@@ -50,7 +56,7 @@ def child_text(node, name):
         if local_name(c.tag)==name.lower(): return ''.join(c.itertext()).strip()
     return ""
 
-def parse_feed(raw, category, source):
+def parse_feed(raw, category, source, region):
     import xml.etree.ElementTree as ET
     root=ET.fromstring(raw)
     entries=[]
@@ -67,16 +73,16 @@ def parse_feed(raw, category, source):
                     if c.attrib.get('rel','alternate')=='alternate': break
         pub=child_text(node,'pubdate') or child_text(node,'published') or child_text(node,'updated')
         if title and link.startswith(('https://','http://')):
-            entries.append({'category':category,'source':source,'title':clean(title),'description':clean(desc),'link':link,'published':parse_date(pub)})
+            entries.append({'category':category,'source':source,'title':clean(title),'description':clean(desc),'link':link,'published':parse_date(pub),'country':'India' if region in ('India','Karnataka') else '', 'country_code':'IN' if region in ('India','Karnataka') else '', 'region':region})
     return entries
 
 def main():
     all_items=[]; errors=[]
-    for category, source, url in FEEDS:
+    for category, source, url, region in FEEDS:
         try:
             req=Request(url,headers={'User-Agent':'DailyWorldBriefing/1.0 (RSS reader; contact: site maintainer)'})
             with urlopen(req,timeout=20) as resp: raw=resp.read(2_500_000)
-            all_items.extend(parse_feed(raw,category,source))
+            all_items.extend(parse_feed(raw,category,source,region))
             print(f"OK {category}: {source}")
         except Exception as exc:
             errors.append(f"{source} ({category}): {exc}")
