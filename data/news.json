@@ -1,13 +1,125 @@
 {
-  "updated_at": "2026-12-21T17:57:54+00:00",
+  "updated_at": "2026-12-22T02:12:06+00:00",
   "items": [
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T01:59+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T01:35+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "description": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+      "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T01:03+00:00"
+    },
+    {
+      "category": "Business",
+      "source": "BBC News",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "description": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T00:01+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T23:06+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T23:02+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T22:46+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T22:44+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "description": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T22:13+00:00"
+    },
+    {
+      "category": "Technology",
+      "source": "BBC News",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "description": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T20:46+00:00"
+    },
     {
       "category": "World",
       "source": "BBC News",
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
       "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
       "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T17:47+00:00"
+      "published": "2026-12-21T19:12+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T18:58+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T18:35+00:00"
+    },
+    {
+      "category": "Science",
+      "source": "BBC News",
+      "title": "Winter storm threatens holiday travel in US",
+      "description": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
+      "link": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T18:03+00:00"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T17:59+00:00"
     },
     {
       "category": "World",
@@ -18,7 +130,7 @@
       "published": "2026-12-21T16:47+00:00"
     },
     {
-      "category": "World",
+      "category": "Technology",
       "source": "BBC News",
       "title": "China vows measures against US laws to restrict AI chip exports",
       "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
@@ -40,14 +152,6 @@
       "description": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
       "link": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T15:00+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T14:53+00:00"
     },
     {
       "category": "World",
@@ -245,7 +349,7 @@
       "category": "World",
       "source": "BBC News",
       "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
       "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T00:28+00:00"
     },
@@ -314,28 +418,12 @@
       "published": "2026-12-20T07:40+00:00"
     },
     {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "Ancient woodland purchase expands nature reserve",
-      "description": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
-      "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T07:05+00:00"
-    },
-    {
       "category": "Business",
       "source": "BBC News",
       "title": "The food banks relieving Christmas anxiety",
       "description": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
       "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T06:47+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:49+00:00"
     },
     {
       "category": "Technology",
@@ -400,14 +488,6 @@
       "description": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
       "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T06:39+00:00"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T01:13+00:00"
     },
     {
       "category": "Technology",
@@ -530,14 +610,6 @@
       "published": "2026-12-18T06:13+00:00"
     },
     {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-      "description": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T06:03+00:00"
-    },
-    {
       "category": "Technology",
       "source": "BBC News",
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
@@ -620,14 +692,6 @@
     {
       "category": "Business",
       "source": "BBC News",
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "description": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-      "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T16:30+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
       "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
@@ -650,7 +714,7 @@
       "published": "2026-12-17T14:04+00:00"
     },
     {
-      "category": "Technology",
+      "category": "Business",
       "source": "BBC News",
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "description": "The social media platform said it strongly disagreed with the decision and would be appealing.",
@@ -666,44 +730,12 @@
       "published": "2026-12-17T13:43+00:00"
     },
     {
-      "category": "Technology",
-      "source": "BBC News",
-      "title": "England's esports team crowned champions of Europe",
-      "description": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T13:05+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "description": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T12:02+00:00"
-    },
-    {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "Why it matters that 2026 will become UK's warmest year on record",
-      "description": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
-      "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T11:41+00:00"
-    },
-    {
       "category": "India",
       "source": "BBC News: India",
       "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
       "description": "The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T08:47+00:00"
-    },
-    {
-      "category": "Science",
-      "source": "BBC News",
-      "title": "2026 will be UK's hottest year on record",
-      "description": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
-      "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T07:12+00:00"
     },
     {
       "category": "India",
@@ -768,38 +800,6 @@
       "description": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
       "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T14:10+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "Watch: Massive search operation after mine explosion in West Bengal",
-      "description": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-      "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:15+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-      "description": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
-      "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T10:00+00:00"
-    },
-    {
-      "category": "India",
-      "source": "BBC News: India",
-      "title": "How India became the world's 'protest capital'",
-      "description": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-      "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T00:31+00:00"
-    },
-    {
-      "category": "Business",
-      "source": "BBC News",
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "description": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T00:03+00:00"
     }
   ],
   "feeds_with_errors": [
