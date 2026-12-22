@@ -11,14 +11,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "news.json"
 FEEDS = [
-    ("World", "BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml"),
-    ("India", "BBC News: India", "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml"),
+    # India: Indian publishers and official public-information sources.
+    ("India", "The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
     ("India", "The Indian Express", "https://indianexpress.com/section/india/feed/"),
-    ("Technology", "BBC News", "https://feeds.bbci.co.uk/news/technology/rss.xml"),
+    ("India", "Hindustan Times", "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"),
+    ("India", "Press Information Bureau (Government of India)", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=17"),
+
+    # World and specialist desks from Indian publishers.
+    ("World", "The Hindu", "https://www.thehindu.com/news/international/feeder/default.rss"),
+    ("World", "The Indian Express", "https://indianexpress.com/section/world/feed/"),
     ("Technology", "The Indian Express", "https://indianexpress.com/section/technology/feed/"),
-    ("Science", "BBC News", "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"),
     ("Science", "The Indian Express", "https://indianexpress.com/section/technology/science/feed/"),
-    ("Business", "BBC News", "https://feeds.bbci.co.uk/news/business/rss.xml"),
     ("Business", "The Indian Express", "https://indianexpress.com/section/business/feed/"),
 ]
 
