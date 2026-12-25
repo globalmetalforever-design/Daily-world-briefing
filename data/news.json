@@ -1,6 +1,303 @@
 {
-  "updated_at": "2026-12-24T18:53:44+00:00",
+  "updated_at": "2026-12-25T00:20:24+00:00",
   "items": [
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Between temple bells and election drums",
+      "description": "Ahead of the 2027 Uttar Pradesh election, the Krishna Janmabhoomi-Shahi Idgah dispute is gaining political currency in Mathura. But beyond the temple politics, residents are grappling with civic neglect, tourism pressures, and fears over their homes and livelihoods, reports Ishita Mishra",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
+      "published": "2026-12-24T23:20+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "World",
+      "source": "The Hindu",
+      "title": "Five killed in Iraq militia incident, cause disputed",
+      "description": "The sources described the incident as an ‌attack, but Iraqi authorities said they had found no evidence of ‌an airstrike or that the vehicles ‌had ⁠been targeted",
+      "link": "https://www.thehindu.com/news/international/five-killed-in-iraq-militia-incident-cause-disputed/article71854620.ece",
+      "published": "2026-12-24T23:08+00:00",
+      "country": "",
+      "country_code": "",
+      "region": "World"
+    },
+    {
+      "category": "World",
+      "source": "The Hindu",
+      "title": "U.K., Israel committed to 'more constructive' relations",
+      "description": "Relations between the two countries have soured in recent years over the war in Gaza and rising Israeli settler violence in the occupied West Bank.",
+      "link": "https://www.thehindu.com/news/international/uk-israel-committed-to-more-constructive-relations/article71850519.ece",
+      "published": "2026-12-24T22:54+00:00",
+      "country": "",
+      "country_code": "",
+      "region": "World"
+    },
+    {
+      "category": "World",
+      "source": "The Hindu",
+      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+      "description": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”",
+      "link": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+      "published": "2026-12-24T22:46+00:00",
+      "country": "",
+      "country_code": "",
+      "region": "World"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+      "description": "The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by the Haryana Congress.",
+      "link": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
+      "published": "2026-12-24T22:20+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+      "description": "Maratha quota activist demands removal of Radhakrishna Vikhe Patil as chairman of the Cabinet subcommittee on Maratha reservation; supporters call for Jalna district bandh on December 26",
+      "link": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+      "published": "2026-12-24T21:22+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Army jawan stabbed to death in clash after road rage incident in Bihar's Bhojpur",
+      "description": "The deceased, identified as Pradyuman Kumar, was a resident of neighbouring Bhimpur village",
+      "link": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece",
+      "published": "2026-12-24T21:13+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Muted Christmas celebrations in West Bengal",
+      "description": "NHRC full bench has set aside an order passed by their single bench which had asked schools to take consent from children’s parents for participating in Christmas celebrations",
+      "link": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
+      "published": "2026-12-24T21:07+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "West Bengal Police arrest Tulu Mondal, prime accused in fake receipt scam involving illegal stone quarrying",
+      "description": "",
+      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece",
+      "published": "2026-12-24T20:58+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "India, Nepal committed to taking ties to new heights: Modi",
+      "description": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+      "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+      "published": "2026-12-24T20:45+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Pumps brought to drain water from West Bengal’s Asansol mine",
+      "description": "All 10 accused in the case have been arrested; they include Alok Agarwal, the director of Innovative Mining Projects Private Limited, the company which was carrying on the mining operations, and Soumen Chatterjee, its general manager.",
+      "link": "https://www.thehindu.com/news/national/west-bengal/pumps-brought-to-drain-water-from-west-bengals-asansol-mine/article71853882.ece",
+      "published": "2026-12-24T20:29+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Delhi Sangam Vihar bus crash: DTC driver sent to 14-day judicial custody, fresh frontal CCTV footage emerges",
+      "description": "Defence claims brake failure, while police question the driver’s actions moments before the crash, court orders preservation of complete bus cabin footage.",
+      "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sangam-vihar-bus-crash-dtc-driver-sent-to-14-day-judicial-custody-fresh-frontal-cctv-footage-emerges/article71853441.ece",
+      "published": "2026-12-24T20:09+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "SIR: 857 re-inclusion forms received since December 16, says Delhi CEO",
+      "description": "The extension came after a special verification exercise, which ended on December 7, saw more than 46.6 lakh enumeration forms marked as \"uncollectable\"",
+      "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
+      "published": "2026-12-24T19:46+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Christmas Eve brings families together at Madurai churches",
+      "description": "",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
+      "published": "2026-12-24T19:32+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Kuki man killed in Manipur ambush",
+      "description": "The Christmas Eve killing undermines an appeal by Kuki and Naga church leaders in November for restraint during the festive season, while raising concerns over the safety of residents along the Myanmar border",
+      "link": "https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
+      "published": "2026-12-24T19:26+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Silent killer: On the Odisha asphyxiation deaths",
+      "description": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
+      "link": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+      "published": "2026-12-24T19:23+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "World",
+      "source": "The Hindu",
+      "title": "Lebanon on the brink: On the protests by Hezbollah",
+      "description": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
+      "link": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+      "published": "2026-12-24T19:20+00:00",
+      "country": "",
+      "country_code": "",
+      "region": "World"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Delimitation and the risk of erasing a political voice",
+      "description": "By tying Scheduled Caste and Scheduled Tribe seats to 2011 Census figures until after 2051, the new delimitation law risks leaving marginalised communities underrepresented",
+      "link": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
+      "published": "2026-12-24T19:16+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "Karnataka",
+      "source": "The Hindu (Karnataka)",
+      "title": "Karnataka in 2026: A year in focus",
+      "description": "",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-in-2026-a-year-in-focus/article71853133.ece",
+      "published": "2026-12-24T19:15+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "Karnataka"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Gurugram high-rise fire: Builder and son arrested in Amritsar three days after blaze claims life of woman",
+      "description": "The arrests follow allegations of serious fire-safety lapses at the Sector 37D society, where 42-year-old Farhana Khan died while trying to escape a fire that engulfed her 16th-floor apartment; two society officials have also been arrested",
+      "link": "https://www.thehindu.com/news/national/haryana/gurugram-high-rise-fire-builder-and-son-arrested-in-amritsar-three-days-after-blaze-claims-life-of-woman/article71854258.ece",
+      "published": "2026-12-24T19:14+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "Karnataka",
+      "source": "The Hindu (Karnataka)",
+      "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
+      "description": "Used as a kitchen in the Vijayanagara era, the structure has a stone foundation, and its walls were built using stones and a mixture of bricks and sand; how did the wall collapse despite the absence of rainfall, ask heritage enthusiasts",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
+      "published": "2026-12-24T19:08+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "Karnataka"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "A tiger’s escape offers lessons in preparedness",
+      "description": "Authorities should consider setting up animal rehabilitation centres away from human settlements and close to natural forest habitats",
+      "link": "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece",
+      "published": "2026-12-24T19:08+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "Karnataka",
+      "source": "The Hindu (Karnataka)",
+      "title": "Karnataka sets up India’s first Directorate of Consumer Affairs",
+      "description": "New body to monitor misleading advertisements, hidden charges, dark patterns and unfair trade practices; State adopts ‘Nambike’ resolution",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-sets-up-indias-first-directorate-of-consumer-affairs/article71852318.ece",
+      "published": "2026-12-24T19:02+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "Karnataka"
+    },
+    {
+      "category": "Karnataka",
+      "source": "The Hindu (Karnataka)",
+      "title": "Home Minister directs police to frame SOP for operation of condiment shops",
+      "description": "Priyank Kharge issues directions after representatives of Karnataka State Labour Council raise concerns over the problems faced by owners of nearly 68,000 condiment shops and other small businesses, including bakeries, in Bengaluru",
+      "link": "https://www.thehindu.com/news/cities/bangalore/home-minister-directs-police-to-frame-sop-for-operation-of-condiment-shops/article71853919.ece",
+      "published": "2026-12-24T19:01+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "Karnataka"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "YSRCP must accept poll defeat with grace in Rajam, says municipal chairperson",
+      "description": "Unable to accept the defeat in local body polls, the YSRCP leaders are resorting to mudslinging on NDA leaders",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-must-accept-poll-defeat-with-grace-in-rajam-says-municipal-chairperson/article71852477.ece",
+      "published": "2026-12-24T18:57+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "BJP MP Purandeswari seeks crop-specific restoration assistance from Centre for cyclone-hit ryots in Andhra Pradesh",
+      "description": "Purandeswari appeals to the Centre to consider changes in the existing norms for the SRDF and NDRF aid for input subsidy for the damaged horticultural crops",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-mp-purandeswari-seeks-crop-specific-restoration-assistance-from-centre-for-cyclone-hit-ryots-in-andhra-pradesh/article71852887.ece",
+      "published": "2026-12-24T18:54+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "T.N. govt. reshuffles IAS officers",
+      "description": "",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-reshuffles-ias-officers/article71854324.ece",
+      "published": "2026-12-24T18:48+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
     {
       "category": "India",
       "source": "The Hindu",
@@ -30,17 +327,6 @@
       "description": "",
       "link": "https://www.thehindu.com/news/national/kerala/paris-viswanadhan-passes-away/article71854028.ece",
       "published": "2026-12-24T18:29+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "Haryana Cong. MPs introduce Bill seeking legal guarantee for MSP",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
-      "published": "2026-12-24T17:56+00:00",
       "country": "India",
       "country_code": "IN",
       "region": "India"
@@ -212,17 +498,6 @@
     },
     {
       "category": "India",
-      "source": "The Hindu",
-      "title": "Dense fog blankets Delhi, red alert issued as visibility drops to zero; at least 70 flights cancelled at IGI Airport",
-      "description": "Safdarjung records zero visibility as very dense fog disrupts road and air traffic; office-goers struggle with morning commute, while airport visibility improves to 900 metres by noon.",
-      "link": "https://www.thehindu.com/news/cities/Delhi/dense-fog-in-new-delhi-imd-orange-alert-flight-operation-disrupted/article71851352.ece",
-      "published": "2026-12-24T17:16+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
       "source": "Hindustan Times",
       "title": "Anupam Kher targets Rahul Gandhi after Youth Congress defaces his school: ‘Did you allow them?’",
       "description": "Anupam Kher reacted to the defacement of his office and acting school walls by Youth Congress workers and said that the incident “would not change his views”.",
@@ -246,6 +521,17 @@
     {
       "category": "India",
       "source": "The Hindu",
+      "title": "I am here despite the Collegium system: Delhi High Court Justice Kathpalia",
+      "description": "Justice Girish Kathpalia questions lack of transparency and alleges that the Collegium system had facilitated the deprivation of his seniority and lawful entitlement",
+      "link": "https://www.thehindu.com/news/cities/Delhi/i-am-here-despite-the-collegium-system-delhi-high-court-justice-kathpalia/article71853397.ece",
+      "published": "2026-12-24T17:13+00:00",
+      "country": "India",
+      "country_code": "IN",
+      "region": "India"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
       "title": "Govt. aid to sportspersons through P4 scheme yielding positive results, says NTR Collector",
       "description": "Felicitating gold medal winning archer Cherukuri Dolly Shivani and her coaches, Lakshmisha recalls that around two years ago, the State government had suggested extending government and P4 programme support to the players undergoing training at Volga Archery Academy",
       "link": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aid-to-sportspersons-through-p4-scheme-yielding-positive-results-says-ntr-collector/article71853490.ece",
@@ -261,17 +547,6 @@
       "description": "The IAF said it evacuated over 200 stranded people in two days using C-130J, C-17 and AN-32 aircraft after snow and avalanches closed the Srinagar-Leh road.",
       "link": "https://www.hindustantimes.com/india-news/over-200-people-evacuated-by-iaf-jets-after-heavy-snowfall-along-zojila-pass-101798127364600.html",
       "published": "2026-12-24T17:08+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "Kuki man killed in Manipur ambush",
-      "description": "The Christmas Eve killing undermines an appeal by Kuki and Naga church leaders in November for restraint during the festive season, while raising concerns over the safety of residents along the Myanmar border",
-      "link": "https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
-      "published": "2026-12-24T17:07+00:00",
       "country": "India",
       "country_code": "IN",
       "region": "India"
@@ -585,61 +860,6 @@
       "region": "Karnataka"
     },
     {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "No coercive steps against Kolathur residents, orders SC",
-      "description": "Their homes at Bharath Rajiv Gandhi Nagar in Kolathur are facing demolition",
-      "link": "https://www.thehindu.com/news/national/no-coercive-steps-against-kolathur-residents-orders-sc/article71853751.ece",
-      "published": "2026-12-24T15:57+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "Four Tamil Nadu-based deep tech firms secure Centre’s RDI funding support",
-      "description": "XYMA Analytics Private Limited, Big Bang Boom Solutions Private Limited, Sthyr Energy Private Limited, and Meine Electric Private Limited are the four companies from Tamil Nadu that have got the approval for their projects from the Technology Development Board",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/four-tamil-nadu-based-deep-tech-firms-secure-centres-rdi-funding-support/article71853800.ece",
-      "published": "2026-12-24T15:51+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "Two missing after projectile strikes oil tanker carrying 13 Indians off Oman",
-      "description": "Eight Indian seafarers and a Bangladeshi crew member have been safely evacuated, while three injured Indian crew members are receiving medical treatment at hospitals in Sohar and Shinas",
-      "link": "https://www.thehindu.com/news/national/2-indian-seafarers-missing-after-oil-tanker-struck-by-projectile-off-oman-coast/article71853757.ece",
-      "published": "2026-12-24T15:50+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "SHANTI Act on nuclear energy comes into force",
-      "description": "The Act opens India’s nuclear power sector to private and foreign participation; While previous rules placed near unlimited liability in case of a nuclear damage, the SHANT Act puts it between ₹100 crore and ₹3,000 crore",
-      "link": "https://www.thehindu.com/news/national/shanti-act-on-nuclear-energy-comes-into-force/article71853600.ece",
-      "published": "2026-12-24T15:46+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "ABVP adopts resolution backing women’s political participation at Hyderabad meet",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/telangana/abvp-adopts-resolution-backing-womens-political-participation-at-hyderabad-meet/article71853196.ece",
-      "published": "2026-12-24T15:44+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
       "category": "Karnataka",
       "source": "The Hindu (Karnataka)",
       "title": "Six of Chincholi family killed in road accident during trip to Ayodhya",
@@ -649,17 +869,6 @@
       "country": "India",
       "country_code": "IN",
       "region": "Karnataka"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "There is no middle ground between BJP-RSS and those who resist them: Rahul Gandhi",
-      "description": "Leader of the Opposition Rahul Gandhi, setting down a concrete binary between two opposing forces, the “anti-constitutional force” of the BJP and RSS and those resisting it, says that any party that sits in the middle will be referred to as a traitor",
-      "link": "https://www.thehindu.com/news/national/will-call-those-who-bow-down-traitors-dont-care-if-anyone-takes-offence-rahul/article71852106.ece",
-      "published": "2026-12-24T15:42+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
     },
     {
       "category": "Karnataka",
@@ -684,50 +893,6 @@
       "region": "Karnataka"
     },
     {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "Chief Minister Chandrababu Naidu to lay stone for two space manufacturing facilities in Tirupati district on December 25",
-      "description": "Hyderabad-based Skyroot Aerospace and Bengaluru-based EtherealX will be making a formal beginning to give shape to Space City",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-to-lay-stone-for-two-space-manufacturing-facilities-in-tirupati-district-on-december-25/article71853742.ece",
-      "published": "2026-12-24T15:39+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "Major fire breaks out in furniture godown at Rajampeta",
-      "description": "Property damage has been estimated at ₹50 lakh; officials suspect flame from the traditional lamp lit in the godown before it was shut down could have triggered the fire",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/major-fire-breaks-out-in-furniture-godown-at-rajampeta/article71853484.ece",
-      "published": "2026-12-24T15:38+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "Rahul calling everyone traitor out of frustration, says Amit Shah",
-      "description": "“Rahul ji, women’s reservation and delimitation are now both realities in this country. Accept them, lest you end up alone in your own party while opposing them,” says Union Home Minister",
-      "link": "https://www.thehindu.com/news/national/rahul-calling-everyone-traitor-out-of-frustration-says-amit-shah/article71853402.ece",
-      "published": "2026-12-24T15:36+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "CM confident of Centre’s support to start Metro Phase-II in three months",
-      "description": "Revanth says discussions with the Union government on the project has been fruitful and the State is awaiting an official announcement from the Centre; states that the government is exploring different funding options to take up the project",
-      "link": "https://www.thehindu.com/news/national/telangana/cm-confident-of-centres-support-to-start-metro-phase-ii-in-three-months/article71853831.ece",
-      "published": "2026-12-24T15:36+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
       "category": "Karnataka",
       "source": "The Hindu (Karnataka)",
       "title": "Mallikarjun Kharge to inaugurate mass wedding event today",
@@ -737,61 +902,6 @@
       "country": "India",
       "country_code": "IN",
       "region": "Karnataka"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "Huge boulder falls on vehicle in Idukki, tourists escape unhurt",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/kerala/huge-boulder-falls-on-vehicle-in-idukki-tourists-escape-unhurt/article71853773.ece",
-      "published": "2026-12-24T15:32+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "Nadendla Manohar stresses need for awareness about protection of consumer rights",
-      "description": "The Consumer Affairs Minister advises people to remain more vigilant against online fraud and cybercrimes involving digital transactions",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/nadendla-manohar-stresses-need-for-awareness-about-protection-of-consumer-rights/article71853589.ece",
-      "published": "2026-12-24T15:32+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "K.C. Venugopal moves Bill to regulate vehicle modifications, proposes Standardisation Board",
-      "description": "The Private Member’s Bill proposes that the Board be tasked with testing and certifying aftermarket automotive parts, accessories and performance upgrades and publishing a unified manual of Safe Modification Guidelines for the public",
-      "link": "https://www.thehindu.com/news/national/kc-venugopal-moves-bill-to-regulate-vehicle-modifications-proposes-standardisation-board/article71853322.ece",
-      "published": "2026-12-24T15:30+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "APSRTC to operate 7,554 special buses for Sankranti",
-      "description": "Addressing a press conference, corporation’s Joint Managing Director says no additional fares will be charged for the special services; 4,157 buses to operate before and 3,397 after festival",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-to-operate-7554-special-buses-for-sankranti/article71853467.ece",
-      "published": "2026-12-24T15:28+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "HC dismisses pleas of Shailima, Gopikrishna in oocyte racket cases",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/telangana/hc-dismisses-pleas-of-shailima-gopikrishna-in-oocyte-racket-cases/article71853536.ece",
-      "published": "2026-12-24T15:25+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
     },
     {
       "category": "Karnataka",
@@ -928,17 +1038,6 @@
     {
       "category": "Karnataka",
       "source": "The Hindu (Karnataka)",
-      "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
-      "description": "Used as a kitchen in the Vijayanagara era, the structure has a stone foundation, and its walls were built using stones and a mixture of bricks and sand; how did the wall collapse despite the absence of rainfall, ask heritage enthusiasts",
-      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
-      "published": "2026-12-24T14:41+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "Karnataka"
-    },
-    {
-      "category": "Karnataka",
-      "source": "The Hindu (Karnataka)",
       "title": "IMD pursuing installation of two Doppler Weather Radars in Bengaluru",
       "description": "A site at Hesaraghatta has been identified for the installation of C-Band DWR; for the X-Band DWR, the IMD is yet to identify a technically suitable site for its installation",
       "link": "https://www.thehindu.com/news/national/karnataka/imd-pursuing-installation-of-two-doppler-weather-radars-in-bengaluru/article71853381.ece",
@@ -972,17 +1071,6 @@
     {
       "category": "Karnataka",
       "source": "The Hindu (Karnataka)",
-      "title": "Karnataka sets up India’s first Directorate of Consumer Affairs",
-      "description": "New body to monitor misleading advertisements, hidden charges, dark patterns and unfair trade practices; State adopts ‘Nambike’ resolution",
-      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-sets-up-indias-first-directorate-of-consumer-affairs/article71852318.ece",
-      "published": "2026-12-24T14:23+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "Karnataka"
-    },
-    {
-      "category": "Karnataka",
-      "source": "The Hindu (Karnataka)",
       "title": "NIMHANS adds 215 apps to mental health repository after fresh review",
       "description": "Updated repository lists apps that meet minimum quality standards; researchers caution that inclusion does not indicate clinical effectiveness",
       "link": "https://www.thehindu.com/news/national/karnataka/nimhans-adds-215-apps-to-mental-health-repository-after-fresh-review/article71853110.ece",
@@ -1012,94 +1100,6 @@
       "country": "",
       "country_code": "",
       "region": "World"
-    },
-    {
-      "category": "Karnataka",
-      "source": "The Hindu (Karnataka)",
-      "title": "Chikkamagaluru DC asks banks not to force farmers for loan repay",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/karnataka/chikkamagaluru-dc-asks-banks-not-to-force-farmers-for-loan-repay/article71853090.ece",
-      "published": "2026-12-24T14:09+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "Karnataka"
-    },
-    {
-      "category": "Karnataka",
-      "source": "The Hindu (Karnataka)",
-      "title": "Call for developing new perspectives to studying Dasa literature",
-      "description": "They will help gain a deeper understanding of its philosophical, social and literary significance, according to critic H.N. Muralidhar",
-      "link": "https://www.thehindu.com/news/national/karnataka/call-for-developing-new-perspectives-to-studying-dasa-literature/article71849256.ece",
-      "published": "2026-12-24T14:04+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "Karnataka"
-    },
-    {
-      "category": "Karnataka",
-      "source": "The Hindu (Karnataka)",
-      "title": "Sports and cultural event for special children held in Shivamogga",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/karnataka/sports-and-cultural-event-for-special-children-held-in-shivamogga/article71852782.ece",
-      "published": "2026-12-24T13:57+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "Karnataka"
-    },
-    {
-      "category": "India",
-      "source": "Hindustan Times",
-      "title": "Delhi court dismisses plea seeking FIR against Assam CM Sarma over alleged hate speech",
-      "description": "A Delhi court dismissed a plea seeking an FIR against Assam CM Himanta Sarma over a February 2025 Babarpur rally speech, finding no cognisable offence.",
-      "link": "https://www.hindustantimes.com/india-news/delhi-court-dismisses-plea-seeking-fir-against-assam-cm-himanta-sarma-over-alleged-hate-speech-101798118007816.html",
-      "published": "2026-12-24T13:57+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "Karnataka",
-      "source": "The Hindu (Karnataka)",
-      "title": "Elephant sanctuaries planned, says Minister",
-      "description": "Ramalinga Reddy inaugurates elephant camp in Uttara Kannada, says such sanctuaries will help reduce man-animal conflicts",
-      "link": "https://www.thehindu.com/news/national/karnataka/elephant-sanctuaries-planned-says-minister/article71849595.ece",
-      "published": "2026-12-24T13:54+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "Karnataka"
-    },
-    {
-      "category": "India",
-      "source": "Hindustan Times",
-      "title": "‘Total opacity, arbitrariness’: Delhi HC judge slams collegium system in farewell note, recalls being superseded twice",
-      "description": "Justice Girish Kathpalia said he became a high court judge \"despite the collegium system\", not because of it.",
-      "link": "https://www.hindustantimes.com/india-news/total-opacity-arbitrariness-delhi-hc-judge-girish-kathpalia-slams-collegium-system-101798120395142.html",
-      "published": "2026-12-24T13:53+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "India",
-      "source": "Hindustan Times",
-      "title": "Supreme Court restores Telangana HC order allowing Bishop A Simeon to resume episcopal duties",
-      "description": "Suspension followed objections over his affidavit on caste and religion; the single judge found breaches of natural justice and the church's disciplinary code.",
-      "link": "https://www.hindustantimes.com/india-news/supreme-court-restores-telangana-hc-order-allowing-bishop-a-simeon-to-resume-episcopal-duties-101798119260392.html",
-      "published": "2026-12-24T13:52+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "India"
-    },
-    {
-      "category": "Karnataka",
-      "source": "The Hindu (Karnataka)",
-      "title": "Seers, others to discuss steps against alcoholism, drug abuse at Benakal on Sunday",
-      "description": "Views and resolutions emerging from the conference will be compiled and presented to the Chief Minister for further action",
-      "link": "https://www.thehindu.com/news/national/karnataka/seers-others-to-discuss-steps-against-alcoholism-drug-abuse-at-benakal-on-sunday/article71849617.ece",
-      "published": "2026-12-24T13:47+00:00",
-      "country": "India",
-      "country_code": "IN",
-      "region": "Karnataka"
     }
   ],
   "feeds_with_errors": [
